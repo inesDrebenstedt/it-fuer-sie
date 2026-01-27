@@ -1,0 +1,30 @@
+.navbar {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 8%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 20px;
+	background-color: #383838;
+	color: #fff;
+	z-index: 1000;
+}
+
+.nav-links {
+	display: flex;
+	gap: 15px;
+	margin-right: 5%;
+}
+
+.logo-image {
+	display: block;      
+    max-width: 30%;      
+	object-fit: contain;
+}
+
+.logo-image  img:hover {
+  transform: scale(1.2); /* hover effect */
+}

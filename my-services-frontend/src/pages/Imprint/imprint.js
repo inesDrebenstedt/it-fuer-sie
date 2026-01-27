@@ -1,0 +1,111 @@
+import './imprint.scss';
+
+function Imprint() {
+	return (
+		<div className="imprint-page">
+			<h1>Impressum</h1>
+			<p>Angaben gemäß § 5 TMG:</p>
+			<p>
+				Dr. Ines Drebenstedt<br />
+				Innsbrucker Str. 22<br />
+				63073 Offenbach am Main<br />
+			</p>
+			<p>Kontakt:<br />
+				Telefon: 01234-56789<br />
+				E-Mail: max.mustermann@example.com <br />
+			</p>
+			<p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:<br />
+				Dr. Ines Drebenstedt<br />
+				Innsbrucker Str. 22<br />
+				63073 Offenbach am Main<br />
+			</p>
+
+			<div>
+				<br />
+				<h1>Datenschutzerklärung</h1>
+
+			</div>
+			<div className="data-protection">
+				<div>
+					Die Verarbeitung personenbezogener Daten erfolgt gemäß der Datenschutz-Grundverordnung (DSGVO) und den geltenden nationalen Datenschutzbestimmungen.<br />
+					<br />
+					<h4>Für die Datenverarbeitung auf dieser Webseite ist verantwortlich (Datenschutzbeauftragte):</h4><br />
+					<br />
+					Dr. Ines Drebenstedt<br />
+					Innsbrucker Str. 22<br />
+					63073 Offenbach am Main<br />
+					<br />
+					<br />
+					<h4>Kontaktdaten des Seitenbetreibers & der Datenschutzbeauftragten:</h4><br />
+					Telefon: 015203475071<br />
+					E-Mail: drebenstedt.it.services@gmail.com<br />
+					<br />
+					<br />
+					Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:<br />
+					Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
+					Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.<br />
+					<br />
+
+					Ihre Daten werden im Zuge der Vertragserfüllung an Dritte weitergegeben, wenn dies zur Erfüllung des Vertrages notwendig ist
+					oder im Falle von Rechtsstreitigkeiten an unsere Rechtsvertretung bzw. das zuständige Gericht.<br />
+					<br />
+					Die Absicht, Ihre Daten ins Ausland zu übertragen besteht nicht.<br />
+				</div>
+
+				<div className='data-protection user-rights'>
+
+					<h3>Welche Rechte stehen Ihnen zu, wenn ich Ihre Daten verarbeite?</h3>
+					<ul>
+						<li>Recht auf Auskunft</li>
+						<li>Recht auf Berichtigung</li>
+						<li>Recht auf Löschung</li>
+						<li>Recht auf Einschränkung der Verarbeitung</li>
+						<li>Recht auf Datenübertragbarkeit</li>
+						<li>Widerspruchsrecht</li>
+						<li>Recht auf Widerruf der Einwilligung</li>
+						<li>Beschwerderecht bei der Aufsichtsbehörde</li>
+					</ul>
+				</div>
+
+				<h4> Die Dauer der Speicherung Ihrer Daten erfolgt nach DSGVO (Art. 5 Abs. 1 lit. e) für folgende Zwecke:</h4>
+				<ol>
+					<li>Vertragserfüllung / Geschäftsbeziehung </li>
+					<ul className="sub-list">
+						<li>Daten werden solange gespeichert, wie der Vertrag aktiv ist.</li>
+						<li>Beispiel: Kundendaten für Lieferungen, Rechnungen etc.</li>
+					</ul>
+
+					<li>Aufbewahrungspflichten nach Handels- und Steuerrecht nach § 257 HGB, § 147 AO</li>
+					<ul className="sub-list">
+						<li>10 Jahre für Buchungsbelege, Rechnungen, Geschäftskorrespondenz</li>
+						<li>6 Jahre für empfangene Handelsbriefe</li>
+					</ul>
+
+					<li>Rechtliche Ansprüche / Gewährleistung bsetehen für</li>
+					<ul className="sub-list">
+						<li>die Vertragserfüllung</li>
+						<li>2 Jahre lang für Mängel, fehlerhafte Abrechnung</li>
+						<li>Steuer-/Buchhaltungspflichten</li>
+						<li>Marketing / Newsletter,
+							solange Einwilligung besteht oder bis Widerruf → maximal notwendig für den Zweck.</li>
+					</ul>
+
+					<li>Aufbewahrungspflichten nach Handels- und Steuerrecht </li>
+					<ul className="sub-list">
+						<li>10 Jahre für Buchungsbelege, Rechnungen, Geschäftskorrespondenz</li>
+						<li>6 Jahre für empfangene Handelsbriefe</li>
+					</ul>
+
+
+					Einwilligung
+
+					Wenn die Daten nur auf Basis einer Einwilligung gespeichert werden,
+					endet die Speicherung, sobald die Einwilligung widerrufen wird.
+				</ol>
+
+
+			</div>
+		</div>
+	);
+}
+export default Imprint;

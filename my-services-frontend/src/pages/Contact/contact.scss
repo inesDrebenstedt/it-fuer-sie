@@ -1,0 +1,63 @@
+.contact-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   // horizontal
+  align-items: center;       // vertikal
+}
+
+.text-zone {
+  width: 100%;
+  max-width: 600px;
+}
+
+.contact-form {
+  max-width: 520px;
+  margin-top: 30px;
+  margin-left: 3%;
+  display: flex;
+  justify-content: center;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 100%;
+    max-width: 520px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    label {
+      font-size: 14px;
+      color: #444;
+      letter-spacing: 0.5px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      background: #fff;
+      transition: all 0.2s ease;
+
+      &:focus {
+        outline: none;
+        border-color: #f5e022ff;
+        box-shadow: 0 0 0 2px rgba(245, 224, 34, 0.25);
+      }
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+  }
+
+
+}

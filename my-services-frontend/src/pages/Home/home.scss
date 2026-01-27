@@ -1,0 +1,66 @@
+.fa-icon {
+	vertical-align: middle;
+	display: inline-block;
+	font-size: 1em;
+	/* Adjust size as needed */
+	height: 1em;
+	width: 1em;
+	/* Optional: add some margin if needed */
+	margin-right: 8px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.phone-icon {
+	margin-bottom: 7px;
+}
+
+.mail-icon {
+	margin-bottom: 5px;
+}
+
+.home-section {
+	padding-top: 10%;
+	height: '80vh';
+	display: 'flex';
+	flex-direction: 'column';
+	justify-content: 'center';
+	align-items: 'center';
+	text-align: 'center';
+	background-color: '#f4f4f4'
+}
+
+.phone-paragraph {
+	font-size: 1.5em;
+	justify-content: 'center';
+	align-items: 'center';
+	text-align: 'center';
+}
+
+.email-paragraph {
+	font-size: 1.5em;
+	justify-content: 'center';
+	align-items: 'center';
+}
+
+.services-link {
+	margin-top: -2%;
+
+}
+
+.hover-text {
+	color: black;
+	/* normal color */
+	transition: color 0.3s ease;
+	/* smooth transition */
+}
+
+.hover-text:hover {
+	color: rgb(71, 32, 202);
+	/* color on hover */
+}
+
+
+
+
+
