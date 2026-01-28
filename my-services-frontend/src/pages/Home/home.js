@@ -10,7 +10,7 @@ function Home() {
 				<h1>IT für Sie!</h1>
 				<h2>Digitalberatung Dr. Ines Drebenstedt</h2>
 				<br />
-				<h3>Dienstleisterin für</h3> <br />
+				<h3>Ihre Dienstleisterin für</h3> <br />
 
 				<div className="link-to-services">
 					<a href="#services" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>

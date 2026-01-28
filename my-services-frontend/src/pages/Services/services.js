@@ -5,7 +5,7 @@ function Services () {
     return (
         <div className="services-page">
 
-			<h2>Meine Leistungen umfassen:</h2>
+			<h2>Meine Leistungen für Sie umfassen</h2>
 			<br></br>
             <ul className="services-list">
                 <li>Fullstack-Softwareentwicklung</li>

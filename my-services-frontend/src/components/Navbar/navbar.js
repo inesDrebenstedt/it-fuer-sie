@@ -1,6 +1,6 @@
 
 import './navbar.scss'
-import CubeLogo_Square from '../../assets/CubeLogo_Square.png'
+import logo from '../../assets/CubeLogo_Square.png'
 
 function Navbar() {
 	return (
@@ -15,7 +15,7 @@ function Navbar() {
 						maxWidth: '35%',
 						height: 'auto',
 						objectFit: 'contain',
-					}} src={CubeLogo_Square} alt="logo" />
+					}} src={logo} alt="logo" />
 					</a>
 				</span>
 			</div>

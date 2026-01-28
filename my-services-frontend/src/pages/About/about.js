@@ -6,7 +6,7 @@ import Button from '../../components/Button/button';
 function About() {
 	return (
 		<section id="about" className="about-me-section">
-			<h2>Über mich:</h2>
+			<h2 className="about-title">Über mich</h2>
 
 			<div style={{
 				fontWeight: 'bold',
