@@ -1,4 +1,5 @@
 import './imprint.scss';
+import { businessEmail } from '../Home/home';
 
 function Imprint() {
 	return (
@@ -11,8 +12,7 @@ function Imprint() {
 				63073 Offenbach am Main<br />
 			</p>
 			<p>Kontakt:<br />
-				Telefon: 01234-56789<br />
-				E-Mail: max.mustermann@example.com <br />
+				E-Mail: {businessEmail} <br />
 			</p>
 			<p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:<br />
 				Dr. Ines Drebenstedt<br />
@@ -36,8 +36,7 @@ function Imprint() {
 					63073 Offenbach am Main<br />
 					<br />
 					<br />
-					<h4>Kontaktdaten des Seitenbetreibers & der Datenschutzbeauftragten:</h4><br />
-					Telefon: 015203475071<br />
+					<h4>Kontaktdaten des Seitenbetreibers & der Datenschutz-Verantwortlichen:</h4><br />
 					E-Mail: drebenstedt.it.services@gmail.com<br />
 					<br />
 					<br />
@@ -46,7 +45,8 @@ function Imprint() {
 					Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.<br />
 					<br />
 
-					Ihre Daten werden im Zuge der Vertragserfüllung an Dritte weitergegeben, wenn dies zur Erfüllung des Vertrages notwendig ist
+					Ihre Daten werden im Zuge der Vertragserfüllung vertraulich behandelt und nur dann an Dritte weitergegeben, 
+					wenn dies zur Erfüllung des Vertrages notwendig ist (z.B. Kartenzahlungsanbieter, Steuerberater, Buchhaltung).<br />
 					oder im Falle von Rechtsstreitigkeiten an unsere Rechtsvertretung bzw. das zuständige Gericht.<br />
 					<br />
 					Die Absicht, Ihre Daten ins Ausland zu übertragen besteht nicht.<br />
@@ -54,15 +54,19 @@ function Imprint() {
 				
 				<div>
 					<h3>
-						Terminvereinbarung über Cal.com
+						
 					</h3>
 					<div>
-						Zweck: Online-Terminverwaltung und Bearbeitung von Kundenanfragen.<br />
-						Verarbeitete Daten: Name, E-Mail-Adresse, Telefonnummer, Terminangaben und freiwillige Nachrichten.<br />
-						Unterauftragnehmer: Amazon Web Services, Cloudflare, Vercel, Postmark, Trigger.dev, Upstash, PostHog, Sentry sowie weitere laut aktueller Unterauftragnehmerliste von Cal.com.<br />
-						Verarbeitungsorte: Überwiegend USA, teilweise Vereinigtes Königreich und Irland.<br />
-						Drittlandübermittlung: EU-US Data Privacy Framework und, soweit erforderlich, EU-Standardvertragsklauseln.<br />
-						Besondere Funktionen: KI, SMS, Video und Zahlungsabwicklung werden nicht verwendet.<br />
+						Für die Online-Terminvereinbarung nutze ich den Dienst Cal.com der Cal.com, Inc., USA.<br />
+
+						Bei einer Terminbuchung werden die von Ihnen eingegebenen personenbezogenen Daten (insbesondere Name, E-Mail-Adresse, Telefonnummer, Terminangaben und freiwillige Nachrichten) verarbeitet.
+						KI, SMS, Video und Zahlungsabwicklung werden dafür nicht verwendet.<br />
+						Die Verarbeitung (Verarbeitungsorte: Überwiegend USA, teilweise Vereinigtes Königreich und Irland.) erfolgt zur Bearbeitung Ihrer Terminanfrage und zur Durchführung vorvertraglicher Maßnahmen gemäß Art. 6 Abs. 1 lit. b DSGVO.<br />
+						Cal.com verarbeitet diese Daten in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags gemäß Art. 28 DSGVO.<br />
+						Eine Übermittlung personenbezogener Daten in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework (Angemessenheitsbeschluss gemäß Art. 45 DSGVO). <br />
+					</div>
+					<div>
+						Besondere Funktionen: .<br />
 					</div>
 				</div>
 

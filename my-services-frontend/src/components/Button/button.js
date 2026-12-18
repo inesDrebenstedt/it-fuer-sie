@@ -1,5 +1,7 @@
 
 
+import './button.scss';
+
 function Button({ onClick, children, type = 'button', className = '' }) {
   return (
 	<button	

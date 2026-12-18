@@ -44,7 +44,8 @@
 	border-radius: 5px;
 	background-color: #f0f0f0;
 	color: #000;
-	font: 15px system-ui, sans-serif;
+	//font: 15px system-ui, sans-serif;
+	font-family: inherit;
 	line-height: normal;
 	text-align: center;
 	cursor: default;
@@ -81,17 +82,20 @@
 	appearance: none;
 	border: 0;
 	border-radius: 5px;
-	background: #4676d7;
+	background: #294C48;
 	color: #fff;
-	padding: 8px 16px;
+	box-sizing: border-box;
+	padding: 24px 8px;
 	font-size: 16px;
 	cursor: pointer;
-	width: 700px;
-	height: 90px;
+	width: 600px;
+	min-height: 90px;
 	font-size: 22px;
+	line-height: 1.6;
+	font-family: inherit;
 	
 	&:hover {
-		background-color: #524d88;
+		background-color: #066f63;
 	}
 }
 

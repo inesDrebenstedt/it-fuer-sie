@@ -3,11 +3,13 @@
   display: flex;
   justify-content: center;   // horizontal
   align-items: center;       // vertikal
+  margin-top: -2%;
 }
 
 .text-zone {
   width: 100%;
   max-width: 600px;
+  font-family: inherit;
 }
 
 .contact-form {

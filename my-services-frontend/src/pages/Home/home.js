@@ -4,9 +4,9 @@ import './home.scss';
 import Button from '../../components/Button/button';
 	
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
+export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";
 
 function Home() {
-	//export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 	return (
 		<div>
 			<div className="home-section">
@@ -16,8 +16,10 @@ function Home() {
 
 				<div className="link-to-services">
 					<a href="#services" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
-						< Button type="submit" 
-						className="services-button">
+						<Button
+							type="submit"
+							className="services-button"
+						>
 							Einrichtung, Benutzerführung,
 							<br /> Handy, Computer, Drucker & Co. <br />
 							Künstliche Intelligenz im Alltag, Datenschutz
@@ -26,7 +28,7 @@ function Home() {
 				</div>
 
 				<br />
-				{/*
+				{/* TODO
 				<p className="phone-paragraph">
 					<FaPhone className="fa-icon phone-icon" />
 					015203475071

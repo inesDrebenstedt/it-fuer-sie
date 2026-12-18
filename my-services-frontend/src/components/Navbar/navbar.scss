@@ -8,7 +8,7 @@
 	justify-content: space-between;
 	align-items: center;
 	padding: 10px 20px;
-	background-color: rgb(131, 82, 188);
+	background-color: #D9A66C;
 	color: #fff;
 	z-index: 1000;
 }
@@ -17,6 +17,7 @@
 	display: flex;
 	gap: 15px;
 	margin-right: 47%;
+	font-family: inherit;
 }
 
 .logo-image {
@@ -28,3 +29,8 @@
 .logo-image  img:hover {
   transform: scale(1.2); /* hover effect */
 }
+ 
+.font-color{
+	color: #000000;
+}
+

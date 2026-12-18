@@ -2,7 +2,6 @@ import './contact.scss';
 import { useRef, useState, useCallback } from "react";
 import Button from '../../components/Button/button';
 //Webpack / Vite takes all imported CSS files and injects them into the single global CSS bundle at runtime:
-import '../../components/Button/button.scss';
 import { getCalApi } from "@calcom/embed-react";
 import { useEffect } from "react";
 import { myEmail } from '../Home/home';
@@ -69,7 +68,7 @@ const Contact = () => {
 						</div>
 						<div>
 							Sie wissen bereits, was Sie möchten? <br />
-							Dann können Sie direkt einen Termin über Cal.com buchen. <br /><br />
+							Dann können Sie direkt einen Termin vereinbaren. <br /><br />
 							
 							<button data-cal-namespace="60min"
 								data-cal-link="ines-drebenstedt-lpbjo8/60min"

@@ -1,33 +1,65 @@
 import './services.scss'
 
 
-function Services () {
-    return (
-        <div className="services-page">
+function Services() {
+    const services = [
+        {
+            icon: "💻",
+            title: "IT-Beratung & Unterstützung",
+            description: "Individuelle IT-Beratung, technische Hilfe und Unterstützung bei Problemen mit Computer, Smartphone und digitalen Geräten."
+        },
+		        {
+            icon: "🧭",
+            title: "Orientierung im digitalen Alltag",
+            description: "Ich helfe Ihnen, sich im Dschungel der Fachbegriffe zurechtzufinden – verständlich, ohne Fachsimpelei."
+        },
+		        {
+            icon: "🤝",
+            title: "Hilfe auf Augenhöhe",
+            description: "Ich hole Sie dort ab, wo Sie stehen. Mit Geduld, Transparenz und einer verständlichen Erklärung für jeden Schritt."
+        },
+        {
+            icon: "🤖",
+            title: "KI – sinnvoll und sicher nutzen",
+            description: "Datensichere KI-Nutzung, Unterstützung bei der Einführung und Hilfe, wenn KI einmal nicht das tut, was sie soll."
+        },
+        {
+            icon: "🔒",
+            title: "Datenschutz & Sicherheit",
+            description: "Verständliche Beratung rund um Datenschutz, Datensicherheit und den sicheren Umgang mit digitalen Diensten."
+        },
+        {
+            icon: "🎓",
+            title: "Schulungen & Workshops",
+            description: "Geduldige Erklärungen, praktische Übungen und verständliche Workshops – angepasst an Ihre Vorkenntnisse."
+        },
 
-			<h2>Die Nüsse, die ich für Sie knacke:</h2>
-			<br></br>
-            <ul className="services-list">
-				<li>Individuelle IT-Beratung und Support</li>
-                <li>Fullstack-Softwareentwicklung (Frontend, Backend, DevOps)</li>
-                <li>Planung und Durchführung von Implementierungslösungen</li>
-				<li>Analyse, Dokumentation, Präsentationen und Reporting</li>
-                <li>Legacy Maintenance und Erneuerung</li>
-				<li>Fehler beheben, die KI verursacht hat</li>
-				<li>Datensichere KI-Nutzung und -Implementierung</li>
-				<li>Beratung zu Datenschutz und Datensicherheit</li>
-				<li>Dort Low Code/No Code einsetzen, wo es Sinn macht und dort streichen,<br/> wo es das System nur umständlicher macht</li>
-                <li>Requirements Engineering und UX Beratung</li>
-				<li>Technische Schulden beseitigen</li>
-				<li>Analyse & Dokumentation</li>
-				<li>Systemkonsolidierung</li>
-				<li>Schulung, Workshops und Vorträge</li>
-                <li>Automatisierung & Strukturen schaffen, wo vorher manuelles Chaos herrschte</li>
-                <li>Zielgruppengerecht Orientierung geben im Dschungel der Fachbegriffe</li>
-				<li>Vermittlung digitaler Kompetenzen, indem ich Sie da abhole, wo Sie stehen, ohne Fachsimpelei</li>
-				<li>Geduld, Transparenz, Augenhöhe & Partnerschaftlichkeit</li>
-            </ul>
-        </div>
+    ];
+
+    return (
+        <section className="services-page">
+            <div className="services-intro">
+                <p>
+                    Technik muss nicht kompliziert sein. <br/>
+                    Ich unterstütze Sie persönlich, verständlich und
+                    ohne unnötiges Fachchinesisch.
+                </p>
+            </div>
+
+            <div className="services-grid">
+                {services.map((service, index) => (
+                    <article className="service-card" key={index}>
+                        <div className="service-icon" aria-hidden="true">
+                            {service.icon}
+                        </div>
+                        <div>
+                            <h3>{service.title}</h3>
+                            <p>{service.description}</p>
+                        </div>
+                    </article>
+                ))}
+            </div>
+        </section>
     );
 }
 
