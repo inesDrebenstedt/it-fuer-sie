@@ -73,7 +73,7 @@ const Contact = () => {
 							<button data-cal-namespace="60min"
 								data-cal-link="ines-drebenstedt-lpbjo8/60min"
 								data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
-								style={{ padding: "20px 40px" }}
+								className="booking-button"
 							>
 								<h4>
 								Termin buchen

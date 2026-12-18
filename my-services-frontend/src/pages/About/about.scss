@@ -7,6 +7,25 @@
 	 margin: 0 auto; 
 }
 
+@media (max-width: 768px) {
+.self-description {
+	width: 100%;
+	max-width: 680px;
+	margin: 0 auto;
+	padding: 0 16px;
+	box-sizing: border-box;
+	text-align: center;
+	}
+}
+
+.about-profile-image {
+  display: block;
+  width: 70%;
+  max-width: 220px;
+  height: auto;
+  margin: 0 auto;
+}
+
 .icon-section {
 	margin-top: 0%;
 	margin-left: 0%;

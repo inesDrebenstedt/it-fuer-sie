@@ -15,7 +15,7 @@
 
 .App-header {
   background-color: #282c34;
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -56,4 +56,11 @@
   margin-top: -7%;
   text-align: center;
   padding: 60px 20px;
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    margin-top: 0;
+    padding: 90px 16px 40px;
+  }
 }

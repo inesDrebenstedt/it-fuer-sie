@@ -14,7 +14,14 @@ function Home() {
 				<h2>Ihre Digitale Alltagshilfe im Rhein-Main-Gebiet</h2>
 				<br />
 
-				<div className="link-to-services">
+				<div 
+				className="link-to-services"
+				  style={{
+					display: 'block',
+					width: '100%',
+					maxWidth: '600px',
+				}}
+				>
 					<a href="#services" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
 						<Button
 							type="submit"

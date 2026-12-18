@@ -1,6 +1,5 @@
 
 import './navbar.scss'
-import logo from '../../assets/CubeLogo_Square.png'
 
 function Navbar() {
 	return (

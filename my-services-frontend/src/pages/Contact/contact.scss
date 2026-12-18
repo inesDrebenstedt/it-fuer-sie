@@ -1,9 +1,19 @@
 .contact-page {
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   justify-content: center;   // horizontal
   align-items: center;       // vertikal
   margin-top: -2%;
+}
+
+@media (max-width: 768px) {
+.contact-page {
+	min-height: 70vh;
+	min-height: 70dvh;
+	margin-top: 0;
+	padding: 40px 16px;
+	box-sizing: border-box;
+	}
 }
 
 .text-zone {
@@ -60,6 +70,31 @@
       resize: vertical;
     }
   }
+}
 
+  @media (max-width: 768px) {
+	input,
+	textarea {
+	width: 100%;
+	box-sizing: border-box;
+	font-size: 16px;
+	}
+  }
+  
+  
+@media (max-width: 768px) {
+.contact-form {
+	width: 100%;
+	margin: 30px auto 0;
+	padding: 0;
+	box-sizing: border-box;
+	}
+}
 
+.booking-button {
+  width: 15dvw;
+  max-width: 420px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 14px 16px;
 }

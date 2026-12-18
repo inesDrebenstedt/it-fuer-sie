@@ -16,13 +16,13 @@ function About() {
 			}}>
 				<span>
 					<a href="https://inesdrebenstedt.github.io/aboutmepage" target="_blank" rel="noopener noreferrer">
-						<img style={{
-							marginTop: '',
-							marginLeft: '20px',
-							maxWidth: '35%',
-							height: 'auto',
-							objectFit: 'contain',
-						}} src={MyFace} alt="logo" />
+						<img
+						className="about-profile-image"
+						src={MyFace}
+						alt="Portrait von Ines Drebenstedt"
+						loading="lazy"
+						decoding="async"
+						/>
 					</a>
 				</span>
 			</div>
