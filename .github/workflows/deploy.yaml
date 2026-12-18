@@ -41,6 +41,8 @@ jobs:
       - name: Build React
         run: npm run build
         working-directory: my-services-frontend
+          env:
+            CI: false
 
       - name: Upload build
         uses: actions/upload-pages-artifact@v4
