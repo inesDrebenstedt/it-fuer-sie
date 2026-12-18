@@ -51,6 +51,20 @@ function Imprint() {
 					<br />
 					Die Absicht, Ihre Daten ins Ausland zu übertragen besteht nicht.<br />
 				</div>
+				
+				<div>
+					<h3>
+						Terminvereinbarung über Cal.com
+					</h3>
+					<div>
+						Zweck: Online-Terminverwaltung und Bearbeitung von Kundenanfragen.<br />
+						Verarbeitete Daten: Name, E-Mail-Adresse, Telefonnummer, Terminangaben und freiwillige Nachrichten.<br />
+						Unterauftragnehmer: Amazon Web Services, Cloudflare, Vercel, Postmark, Trigger.dev, Upstash, PostHog, Sentry sowie weitere laut aktueller Unterauftragnehmerliste von Cal.com.<br />
+						Verarbeitungsorte: Überwiegend USA, teilweise Vereinigtes Königreich und Irland.<br />
+						Drittlandübermittlung: EU-US Data Privacy Framework und, soweit erforderlich, EU-Standardvertragsklauseln.<br />
+						Besondere Funktionen: KI, SMS, Video und Zahlungsabwicklung werden nicht verwendet.<br />
+					</div>
+				</div>
 
 				<div className='data-protection user-rights'>
 

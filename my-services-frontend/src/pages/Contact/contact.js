@@ -1,15 +1,25 @@
 import './contact.scss';
-import { useRef, useState, useCallback  } from "react";
+import { useRef, useState, useCallback } from "react";
 import Button from '../../components/Button/button';
 //Webpack / Vite takes all imported CSS files and injects them into the single global CSS bundle at runtime:
 import '../../components/Button/button.scss';
+import { getCalApi } from "@calcom/embed-react";
+import { useEffect } from "react";
+import { myEmail } from '../Home/home';
 
 
 const Contact = () => {
 
+	useEffect(() => {
+		(async function () {
+			const cal = await getCalApi({ "namespace": "60min" });
+			cal("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
+		})();
+	}, [])
+
 	const [isMailSent, setIsMailSent] = useState(false);
 	const refForm = useRef();
-	
+
 	const submitContactForm = async (data) => {
 		const response = await fetch('http://localhost:3001/api/contact', {
 			method: 'POST',
@@ -23,7 +33,7 @@ const Contact = () => {
 	}
 
 
-	const sendEmail =  (e) => {
+	const sendEmail = (e) => {
 		e.preventDefault();
 		const formData = new FormData(e.target);
 		const payload = {
@@ -32,11 +42,11 @@ const Contact = () => {
 			email: formData.get('sender_email'),
 			message: formData.get('message'),
 		};
-			const result = submitContactForm(payload);
+		const result = submitContactForm(payload);
 
-			setIsMailSent(true);  
-			e.target.reset(); 
-	}  
+		setIsMailSent(true);
+		e.target.reset();
+	}
 
 	return (
 		<>
@@ -47,8 +57,32 @@ const Contact = () => {
 							Kontakt
 
 						</h1>
-
 						<br />
+						<div>
+							Schreiben Sie mir unverbindlich Ihr Anliegen. Ich werde mich schnellstmöglich bei Ihnen melden.<br />
+							Sie wissen nicht, wie Sie Ihr Anliegen formulieren sollen? Kein Problem! <br />
+							Ich helfe Ihnen gerne dabei, Ihre Anfrage zu konkretisieren.
+							<h4>
+								{myEmail}
+							</h4>
+
+						</div>
+						<div>
+							Sie wissen bereits, was Sie möchten? <br />
+							Dann können Sie direkt einen Termin über Cal.com buchen. <br /><br />
+							
+							<button data-cal-namespace="60min"
+								data-cal-link="ines-drebenstedt-lpbjo8/60min"
+								data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+								style={{ padding: "20px 40px" }}
+							>
+								<h4>
+								Termin buchen
+								</h4>
+							</button>
+						</div>
+
+						{/*
 						<p >
 							Ihre Anfrage wird schnellstmöglich beantwortet.
 						</p>
@@ -101,9 +135,11 @@ const Contact = () => {
 								/>
 							</div>
 						}
+							*/}
 					</div>
 				</div>
 			</section>
+
 		</>
 	)
 }

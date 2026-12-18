@@ -8,14 +8,18 @@ function Navbar() {
 			<div style={{ fontWeight: 'bold', fontSize: '1.2em' }}>
 				<span>
 					<a href="https://inesdrebenstedt.github.io/aboutmepage" target="_blank" rel="noopener noreferrer">
+					{/*
 					<img className='logo-image' style={{
 						display: 'block',
-						marginTop: '1%',
+						marginTop: '0.5%',
 						marginLeft: '-1%',
-						maxWidth: '35%',
+						marginBottom: '1%',
+						width: '35%',
 						height: 'auto',
 						objectFit: 'contain',
+						position: 'relative'
 					}} src={logo} alt="logo" />
+					*/}
 					</a>
 				</span>
 			</div>

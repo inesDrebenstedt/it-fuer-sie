@@ -49,7 +49,7 @@ function About() {
 				<div className="go-to-contact">
 					<a href="#contact" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
 						<Button type="submit" className="go-to-contact-button">
-							Zum Kontaktformular
+							Nehmen Sie unverbindlich Kontakt auf
 						</Button>
 					</a>
 				</div>
