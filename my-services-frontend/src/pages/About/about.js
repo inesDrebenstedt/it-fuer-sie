@@ -20,6 +20,7 @@ function About() {
 						className="about-profile-image"
 						src={MyFace}
 						alt="Portrait von Ines Drebenstedt"
+						title="Dr. Ines Drebenstedt"
 						loading="lazy"
 						decoding="async"
 						/>

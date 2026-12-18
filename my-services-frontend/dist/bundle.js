@@ -2821,7 +2821,7 @@
 	  }))), /*#__PURE__*/React.createElement("a", {
 	    target: "_blank",
 	    rel: "noreferrer",
-	    href: "https://github.com/inesDrebenstedt",
+	    href: "https://github.com/inesdrebenstedt",
 	    className: "icon-space"
 	  }, /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement(FaGithub, {
 	    size: 40

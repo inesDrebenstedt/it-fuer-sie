@@ -22,7 +22,7 @@ function Imprint() {
 
 			<div>
 				<br />
-				<h1>Datenschutzerklärung</h1>
+				<h2>Datenschutzerklärung</h2>
 
 			</div>
 			<div className="data-protection">
