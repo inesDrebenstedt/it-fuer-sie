@@ -7,7 +7,7 @@ function Imprint() {
 			<h1>Impressum</h1>
 			<p>Angaben gemäß § 5 TMG:</p>
 			<p>
-				Dr. Ines Drebenstedt<br />
+				Dr. Ines Wagner-Drebenstedt<br />
 				Innsbrucker Str. 22<br />
 				63073 Offenbach am Main<br />
 			</p>
@@ -15,7 +15,7 @@ function Imprint() {
 				E-Mail: {businessEmail} <br />
 			</p>
 			<p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:<br />
-				Dr. Ines Drebenstedt<br />
+				Dr. Ines Wagner-Drebenstedt<br />
 				Innsbrucker Str. 22<br />
 				63073 Offenbach am Main<br />
 			</p>
@@ -31,7 +31,7 @@ function Imprint() {
 					<br />
 					<h4>Für die Datenverarbeitung auf dieser Webseite ist verantwortlich (Datenschutzbeauftragte):</h4><br />
 					<br />
-					Dr. Ines Drebenstedt<br />
+					Dr. Ines Wagner-Drebenstedt<br />
 					Innsbrucker Str. 22<br />
 					63073 Offenbach am Main<br />
 					<br />

@@ -19,8 +19,8 @@ function About() {
 						<img
 						className="about-profile-image"
 						src={MyFace}
-						alt="Portrait von Ines Drebenstedt"
-						title="Dr. Ines Drebenstedt"
+						alt="Portrait von Ines Wagner-Drebenstedt"
+						title="Dr. Ines Wagner-Drebenstedt"
 						loading="lazy"
 						decoding="async"
 						/>
