@@ -11,7 +11,18 @@ function Home() {
 		<div>
 			<div className="home-section">
 				<h1>IT für Sie!</h1>
-				<h2>Ihre Digitale Alltagshilfe im Rhein-Main-Gebiet</h2>
+				<h2>IT-Hilfe für Computer, Smartphone und Drucker</h2>
+
+				<h3>
+				Persönliche IT-Unterstützung in Offenbach und im Rhein-Main-Gebiet
+				</h3>
+
+				<p>
+				Ich unterstütze Sie verständlich bei <br />
+				Computer, Smartphone, Drucker,
+				Datenschutz und künstlicher Intelligenz <br />
+				in Offenbach und Umgebung.
+				</p>
 				<br />
 
 				<div
@@ -37,11 +48,6 @@ function Home() {
 							Dienstleistungen ansehen
 						</Button>
 					</a>
-					
-						<p className="home-intro">
-							Verständliche Hilfe bei Computer, Smartphone, Drucker,
-							Datenschutz und künstlicher Intelligenz.
-						</p>
 				</div>
 
 				<br />

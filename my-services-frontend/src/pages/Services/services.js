@@ -41,8 +41,8 @@ function Services() {
             <div className="services-intro">
                 <p>
                     Technik muss nicht kompliziert sein. <br/>
-                    Ich unterstütze Sie persönlich, verständlich und
-                    ohne unnötiges Fachchinesisch.
+                    Ich unterstütze Sie persönlich, verständlich -
+                    ohne unnötige Fachchbegriffe.
                 </p>
             </div>
 
