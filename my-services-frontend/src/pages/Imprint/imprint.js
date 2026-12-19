@@ -111,7 +111,7 @@ function Imprint() {
 						<li>2 Jahre lang für Mängel, fehlerhafte Abrechnung</li>
 						<li>Steuer-/Buchhaltungspflichten</li>
 						<li>Marketing / Newsletter,
-							solange Einwilligung besteht oder bis Widerruf → maximal notwendig für den Zweck.</li>
+							solange Einwilligung besteht oder bis Widerruf.</li>
 					</ul>
 
 					<li>Aufbewahrungspflichten nach Handels- und Steuerrecht </li>

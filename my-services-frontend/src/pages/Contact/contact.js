@@ -56,11 +56,18 @@ const Contact = () => {
 							Kontakt
 
 						</h1>
+
 						<br />
 						<div>
 							Schreiben Sie mir unverbindlich Ihr Anliegen. Ich werde mich schnellstmöglich bei Ihnen melden.<br />
 							Sie wissen nicht, wie Sie Ihr Anliegen formulieren sollen? Kein Problem! <br />
 							Ich helfe Ihnen gerne dabei, Ihre Anfrage zu konkretisieren.
+							<div>
+								<p>
+									Sie erklären sich durch die Nutzung der unten aufgeführten Kontaktmöglichkeiten damit einverstanden,
+									daß Ihre Daten zur Bearbeitung Ihrer Nachricht <a href="#imprint">verarbeitet und gespeichert</a> werden.
+								</p>
+							</div>
 							<h4>
 								{myEmail}
 							</h4>
@@ -69,14 +76,14 @@ const Contact = () => {
 						<div>
 							Sie wissen bereits, was Sie möchten? <br />
 							Dann können Sie direkt einen Termin vereinbaren. <br /><br />
-							
+
 							<button data-cal-namespace="60min"
 								data-cal-link="ines-drebenstedt-lpbjo8/60min"
 								data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
 								className="booking-button"
 							>
 								<h4>
-								Termin buchen
+									Termin buchen
 								</h4>
 							</button>
 						</div>
