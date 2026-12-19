@@ -1,5 +1,5 @@
 import './imprint.scss';
-import { businessEmail } from '../Home/home';
+import { businessEmail, myEmail, businessPhone } from '../Home/home';
 
 function Imprint() {
 	return (
@@ -12,12 +12,18 @@ function Imprint() {
 				63073 Offenbach am Main<br />
 			</p>
 			<p>Kontakt:<br />
-				E-Mail: {businessEmail} <br />
+				E-Mail: {myEmail} <br />
+				Telefon: {businessPhone}<br />
 			</p>
-			<p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:<br />
+							<br />
+			<p>
+				<h5>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:</h5>
+
 				Dr. Ines Wagner-Drebenstedt<br />
 				Innsbrucker Str. 22<br />
 				63073 Offenbach am Main<br />
+				E-Mail: {businessEmail} <br />
+				Telefon: {businessPhone}<br />
 			</p>
 
 			<div>

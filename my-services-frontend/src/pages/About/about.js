@@ -17,12 +17,12 @@ function About() {
 				<span>
 					<a href="https://inesdrebenstedt.github.io/aboutmepage" target="_blank" rel="noopener noreferrer">
 						<img
-						className="about-profile-image"
-						src={MyFace}
-						alt="Portrait von Ines Wagner-Drebenstedt"
-						title="Dr. Ines Wagner-Drebenstedt"
-						loading="lazy"
-						decoding="async"
+							className="about-profile-image"
+							src={MyFace}
+							alt="Portrait von Ines Wagner-Drebenstedt"
+							title="Dr. Ines Wagner-Drebenstedt"
+							loading="lazy"
+							decoding="async"
 						/>
 					</a>
 				</span>
@@ -30,23 +30,38 @@ function About() {
 			<div className="self-description">
 				<h2>Herzlich willkommen!</h2>
 
-				<p>Schön, dass Sie da sind!</p>
+				<div className="about-block">
+					<p>Schön, dass Sie da sind!</p></div>
 
-				<p>
-				Seit über 20 Jahren beschäftige ich mich beruflich mit IT und Technik.
-				Ich helfe Ihnen gerne bei den kleinen und großen Problemen des digitalen Alltags:
-				wenn der Computer nicht richtig funktioniert, das WLAN Probleme macht,
-				der Drucker streikt oder das Smartphone Fragen aufwirft.
-				</p>
+				<div className="about-block">
+					<p>
+						Seit über 20 Jahren beschäftige ich mich beruflich mit IT und Technik.
+						Meine Erfahrung reicht von der Softwareentwicklung über die IT-Administration bis hin zu Coaching und IT-Sicherheit.
+					</p></div>
+				<div className="about-block">
+					<p>
+						Als ehrenamtliche IT-Beraterin in Frankfurt am Main konnte ich seit 2022 vielen Menschen,
+						darunter vielen Seniorinnen und Senioren, bei der Lösung ihrer technischen Probleme unterstützen. <br />
+						Damit konnte ich ihnen helfen, die digitale Welt besser zu verstehen.
+					</p></div>
 
-				<p>
-				Ich erkläre Ihnen verständlich, was zu tun ist, nehme mir Zeit für Ihre Fragen
-				und suche gemeinsam mit Ihnen nach einer passenden Lösung.
-				</p>
+				<div className="about-block">
+					<p>
+						Gerne helfe ich Ihnen bei den kleinen und großen Problemen des digitalen Alltags:
+						zum Beispiel wenn der Computer nicht richtig funktioniert, das WLAN Probleme macht,
+						der Drucker streikt oder das Smartphone Fragen aufwirft.
+					</p></div>
 
-				<p>
-				Denn Technik soll den Alltag erleichtern – und nicht unnötig kompliziert machen.
-				</p>
+				<div className="about-block">
+					<p>
+						Ich erkläre Ihnen verständlich, was zu tun ist, nehme mir Zeit für Ihre Fragen
+						und suche gemeinsam mit Ihnen nach einer passenden Lösung.
+					</p></div>
+
+				<div className="about-block">
+					<p>
+						Denn Technik soll den Alltag erleichtern – und nicht unnötig kompliziert machen.
+					</p></div>
 
 			</div>
 			<div>
@@ -58,7 +73,7 @@ function About() {
 				</span>
 				<br />
 				<br />
-				
+
 				<div className="go-to-contact">
 					<a href="#contact" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
 						<Button type="submit" className="go-to-contact-button">

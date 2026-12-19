@@ -26,6 +26,7 @@ function Navbar() {
 				<a href="#home" style={{ color: '#000000', margin: '0 15px', textDecoration: 'none' }}>Startseite</a>
 				<a href="#services" style={{ color: '#000000', margin: '0 15px', textDecoration: 'none' }}>Dienstleistungen</a>
 				<a href="#about" style={{ color: '#000000', margin: '0 15px', whiteSpace: 'nowrap', textDecoration: 'none' }}>Über mich</a>
+				<a href="#pricing" style={{ color: '#000000', margin: '0 15px', textDecoration: 'none' }}>Preise</a>
 				<a href="#contact" style={{ color: '#000000', margin: '0 15px', textDecoration: 'none' }}>Kontakt</a>
 				<a href="#imprint" style={{ color: '#000000', margin: '0 15px', textDecoration: 'none' }}>Impressum</a>
 			</div>

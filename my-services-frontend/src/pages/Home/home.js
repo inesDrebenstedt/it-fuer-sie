@@ -5,13 +5,14 @@ import Button from '../../components/Button/button';
 
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";
+export const businessPhone = "+49 15569705326";
 
 function Home() {
 	return (
 		<div>
 			<div className="home-section">
-				<h1>IT für Sie!</h1>
-				<h2>IT-Hilfe für Computer, Smartphone und Drucker</h2>
+				<h1><em>IT für Sie!</em></h1>
+				<h2>IT-Hilfe für Computer, Smartphone & Co.</h2>
 
 				<h3>
 				Persönliche IT-Unterstützung in Offenbach und im Rhein-Main-Gebiet
@@ -20,7 +21,7 @@ function Home() {
 				<p>
 				Ich unterstütze Sie verständlich bei <br />
 				Computer, Smartphone, Drucker,
-				Datenschutz und künstlicher Intelligenz <br />
+				Datenschutz, künstlicher Intelligenz uvm. <br />
 				in Offenbach und Umgebung.
 				</p>
 				<br />
