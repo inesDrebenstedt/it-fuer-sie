@@ -42,7 +42,7 @@ function Services() {
                 <p>
                     Technik muss nicht kompliziert sein. <br/>
                     Ich unterstütze Sie persönlich, verständlich -
-                    ohne unnötige Fachchbegriffe.
+                    ohne unnötige Fachbegriffe.
                 </p>
             </div>
 

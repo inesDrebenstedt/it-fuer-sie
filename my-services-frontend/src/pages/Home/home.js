@@ -15,26 +15,19 @@ function Home() {
 				<h2>IT-Hilfe für Computer, Smartphone & Co.</h2>
 
 				<h3>
-				Persönliche IT-Unterstützung in Offenbach und im Rhein-Main-Gebiet
+					Persönliche IT-Unterstützung in Offenbach und im Rhein-Main-Gebiet
 				</h3>
 
 				<p>
-				Ich unterstütze Sie verständlich bei <br />
-				Computer, Smartphone, Drucker,
-				Datenschutz, künstlicher Intelligenz uvm. <br />
-				in Offenbach und Umgebung.
+					Ich unterstütze Sie verständlich bei <br />
+					Computer, Smartphone, Drucker,
+					Datenschutz, künstlicher Intelligenz uvm. <br />
+					in Offenbach und Umgebung.
 				</p>
 				<br />
 
-				<div
-					className="link-to-services"
-					style={{
-						display: 'block',
-						width: '100%',
-						maxWidth: '600px',
-					}}
-				>
-					<a href="#services" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
+				<div className="link-to-services">
+					<a href="#services" className="home-link">
 						{/*
 						 <Button
 							type="submit"
@@ -64,7 +57,7 @@ function Home() {
 				</p>
 
 				<div>
-					<a href="#contact" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
+					<a href="#contact" className="home-link">
 						< Button type="submit" className="go-to-contact-button">
 							Hier Kontakt aufnehmen
 						</Button>

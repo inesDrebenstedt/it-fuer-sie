@@ -20,26 +20,35 @@
 }
 
 .home-section {
-	min-height: 80vh;
-	min-height: 80dvh;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	text-align: center;
-	background-color: #f4f4f4;
-	box-sizing: border-box;
-	margin-top: -12dvh;
-	padding: clamp(90px, 12vh, 120px) 16px 40px;
+  min-height: 80vh;
+  min-height: 80dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f4f4f4;
+  box-sizing: border-box;
+  margin-top: 0;
+  padding: clamp(90px, 12vh, 120px) 16px 40px;
 }
 
 @media (max-width: 768px) {
-	.link-to-services {
-		display: block;
-		width: calc(100% - 32px);
-		max-width: 600px;
-		margin: 0 auto;
-	}
+  .link-to-services {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .home-section {
+    min-height: auto;
+    margin-top: 0;
+  }
+
+  .email-paragraph {
+    font-size: 1.1rem;
+  }
 }
 
 .phone-paragraph {
@@ -70,4 +79,17 @@
 .hover-text:hover {
 	color: rgb(71, 32, 202);
 	/* color on hover */
+}
+
+.home-link {
+  display: inline-block;
+  margin: 0;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+@media (max-width: 420px) {
+  .home-link {
+    width: 100%;
+  }
 }

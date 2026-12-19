@@ -61,6 +61,10 @@
 @media (max-width: 768px) {
   .home-section {
     margin-top: 0;
-    padding: 112px 16px 40px;
+    padding: 128px 16px 40px;
+  }
+
+  section[id] {
+    scroll-margin-top: 112px;
   }
 }

@@ -81,6 +81,19 @@
     background: #1f3b38;
   }
 }
+
+@media (max-width: 420px) {
+  .go-to-contact-button {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .services-button {
+    width: 100%;
+    min-width: 0;
+  }
+}
 	
 
 .submit-btn {
