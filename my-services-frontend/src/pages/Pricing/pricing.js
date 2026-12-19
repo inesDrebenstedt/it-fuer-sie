@@ -17,7 +17,7 @@ function Pricing() {
 		{
 			title: 'IT-Unterstützung',
 			subtitle: 'Für konkrete Anliegen',
-			price: 'ab 79 €',
+			price: 'ab 80 €',
 			period: (
 				<>
 					pro 60 Minuten
@@ -37,7 +37,7 @@ function Pricing() {
 		{
 			title: 'Workshop',
 			subtitle: 'Individuell für Sie',
-			price: 'ab 249 €',
+			price: 'ab 250 €',
 			period: 'pro Termin, inkl. Anfahrtskosten',
 			description: 'Ein persönliches Lernangebot zu KI, Datenschutz oder einem anderen Thema.',
 			features: [
