@@ -36,6 +36,7 @@
 	/* Dark Gray */
 }
 
+/*
 .go-to-contact-button {
 	display: inline-block;
 	padding: 4px 8px;
@@ -56,6 +57,31 @@
 		transform: translateY(-1px);
 	}
 }
+*/
+
+.go-to-contact-button {
+  min-width: 220px;
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  border: 2px solid #294c48;
+  border-radius: 8px;
+  background: #294c48;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  cursor: pointer;
+
+  &:hover {
+    background: #1f3b38;
+  }
+}
+	
 
 .submit-btn {
 	margin-top: 10px;

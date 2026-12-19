@@ -89,23 +89,43 @@ const Contact = () => {
 							<div className="contact-form">
 								<form ref={refForm} onSubmit={sendEmail}>
 									<div className="form-group">
-										<label></label>
-										<input type="text" name="from_name" placeholder="Ihr Name" required />
+										<label htmlFor="from_name">Ihr Name</label>
+											<input
+											id="from_name"
+											type="text"
+											name="from_name"
+											autoComplete="name"
+											required
+											/>
 									</div>
 
 									<div className="form-group">
-										<label></label>
-										<input type="email" name="sender_email" placeholder="Ihre E-Mail-Adresse" required />
+										<label htmlFor="sender_email">Ihre E-Mail-Adresse</label>
+											<input
+											id="sender_email"
+											type="email"
+											name="sender_email"
+											autoComplete="email"
+											required
+											/>
 									</div>
 
 									<div className="form-group">
-										<label></label>
-										<input type="text" name="subjectField" placeholder="Betreff Ihrer Nachricht" required />
+										<label htmlFor="message">Ihre Nachricht</label>
+											<textarea
+											id="message"
+											name="message"
+											required
+											/>
 									</div>
 
 									<div className="form-group">
-										<label></label>
-										<textarea name="message" placeholder="Ihre Nachricht" required />
+										<label htmlFor="message">Ihre Nachricht</label>
+											<textarea
+											id="message"
+											name="message"
+											required
+											/>
 									</div>
 
 									< Button type="submit" className="submit-btn">

@@ -28,16 +28,28 @@ function About() {
 				</span>
 			</div>
 			<div className="self-description">
-				Hallo und herzlich Willkommen auf meiner Seite.<br></br>
-				Mit meinen 20 Jahren Berufserfahrung verhelfe ich meinen Kunden
-				in den Bereichen <br></br>
-				Entwicklung, Optimierung und Coaching zu nachhaltigen Lösungen
-				und bringe Mehrwert durch Methodik und Wissensvermittlung.
+				<h2>Herzlich willkommen!</h2>
+
+				<p>Schön, dass Sie da sind!</p>
+
+				<p>
+				Seit über 20 Jahren beschäftige ich mich beruflich mit IT und Technik.
+				Ich helfe Ihnen gerne bei den kleinen und großen Problemen des digitalen Alltags:
+				wenn der Computer nicht richtig funktioniert, das WLAN Probleme macht,
+				der Drucker streikt oder das Smartphone Fragen aufwirft.
+				</p>
+
+				<p>
+				Ich erkläre Ihnen verständlich, was zu tun ist, nehme mir Zeit für Ihre Fragen
+				und suche gemeinsam mit Ihnen nach einer passenden Lösung.
+				</p>
+
+				<p>
+				Denn Technik soll den Alltag erleichtern – und nicht unnötig kompliziert machen.
+				</p>
 
 			</div>
 			<div>
-				Ich habe meinen Spaß daran, neue Technologien zu erlernen, Probleme zu beheben und Ideen
-				in funktionierende Lösungen umzusetzen.
 				<br></br>
 				<br></br>
 				<span style={{ fontWeight: 'bold' }}>

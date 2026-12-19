@@ -1,96 +1,98 @@
 .contact-page {
-  min-height: 100dvh;
-  display: flex;
-  justify-content: center;   // horizontal
-  align-items: center;       // vertikal
-  margin-top: -2%;
+	min-height: 100dvh;
+	display: flex;
+	justify-content: center; // horizontal
+	align-items: center; // vertikal
+	margin-top: -2%;
 }
 
 @media (max-width: 768px) {
-.contact-page {
-	min-height: 70vh;
-	min-height: 70dvh;
-	margin-top: 5%;
-	padding: 40px 16px;
-	box-sizing: border-box;
+	.contact-page {
+		min-height: 70vh;
+		min-height: 70dvh;
+		margin-top: 5%;
+		padding: 40px 16px;
+		box-sizing: border-box;
 	}
 }
 
 .text-zone {
-  width: 100%;
-  max-width: 600px;
-  font-family: inherit;
+	width: 100%;
+	max-width: 600px;
+	font-family: inherit;
 }
 
 .contact-form {
-  max-width: 520px;
-  margin-top: 30px;
-  margin-left: 3%;
-  display: flex;
-  justify-content: center;
+	max-width: 520px;
+	margin-top: 30px;
+	margin-left: 3%;
+	display: flex;
+	justify-content: center;
 
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    width: 100%;
-    max-width: 520px;
-  }
+	form {
+		display: flex;
+		flex-direction: column;
+		gap: 18px;
+		width: 100%;
+		max-width: 520px;
+	}
 
-  .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+	.form-group {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
 
-    label {
-      font-size: 14px;
-      color: #444;
-      letter-spacing: 0.5px;
-    }
+		label {
+			font-size: 14px;
+			color: #444;
+			letter-spacing: 0.5px;
+		}
 
-    input,
-    textarea {
-      width: 100%;
-      padding: 14px 16px;
-      border-radius: 6px;
-      border: 1px solid #ccc;
-      font-size: 15px;
-      background: #fff;
-      transition: all 0.2s ease;
+		input,
+		textarea {
+			width: 100%;
+			padding: 14px 16px;
+			border-radius: 6px;
+			border: 1px solid #ccc;
+			font-size: 15px;
+			background: #fff;
+			transition: all 0.2s ease;
 
-      &:focus {
-        outline: none;
-        border-color: #f5e022ff;
-        box-shadow: 0 0 0 2px rgba(245, 224, 34, 0.25);
-      }
-    }
+			&:focus {
+				outline: none;
+				border-color: #f5e022ff;
+				box-shadow: 0 0 0 2px rgba(245, 224, 34, 0.25);
+			}
+		}
 
-    textarea {
-      min-height: 140px;
-      resize: vertical;
-    }
-  }
+		textarea {
+			min-height: 140px;
+			resize: vertical;
+		}
+	}
 }
 
-  @media (max-width: 768px) {
+@media (max-width: 768px) {
+
 	input,
 	textarea {
-	width: 100%;
-	box-sizing: border-box;
-	font-size: 16px;
-	}
-  }
-  
-  
-@media (max-width: 768px) {
-.contact-form {
-	width: 100%;
-	margin: 30px auto 0;
-	padding: 0;
-	box-sizing: border-box;
+		width: 100%;
+		box-sizing: border-box;
+		font-size: 16px;
 	}
 }
 
+
+@media (max-width: 768px) {
+	.contact-form {
+		width: 100%;
+		margin: 30px auto 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+}
+
+/*
 .booking-button {
   width: 40%;
   max-width: 420px;
@@ -104,8 +106,27 @@
   text-align: center;
   white-space: normal;
 }
+  */
+
+.booking-button {
+	width: min(100%, 420px);
+	min-height: 52px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto;
+	padding: 14px 24px;
+	border: 2px solid #294c48;
+	border-radius: 8px;
+	background: #294c48;
+	color: #ffffff;
+	font-family: inherit;
+	font-size: 18px;
+	font-weight: 700;
+	cursor: pointer;
+}
 
 .booking-button h4 {
-  margin: 0;
-  line-height: 1.25;
+	margin: 0;
+	line-height: 1.25;
 }

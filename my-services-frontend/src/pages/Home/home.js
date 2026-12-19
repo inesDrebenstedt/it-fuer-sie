@@ -2,7 +2,7 @@ import React from 'react';
 import { FaPhone, FaEnvelope } from 'react-icons/fa';
 import './home.scss';
 import Button from '../../components/Button/button';
-	
+
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";
 
@@ -14,16 +14,17 @@ function Home() {
 				<h2>Ihre Digitale Alltagshilfe im Rhein-Main-Gebiet</h2>
 				<br />
 
-				<div 
-				className="link-to-services"
-				  style={{
-					display: 'block',
-					width: '100%',
-					maxWidth: '600px',
-				}}
+				<div
+					className="link-to-services"
+					style={{
+						display: 'block',
+						width: '100%',
+						maxWidth: '600px',
+					}}
 				>
 					<a href="#services" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
-						<Button
+						{/*
+						 <Button
 							type="submit"
 							className="services-button"
 						>
@@ -31,7 +32,16 @@ function Home() {
 							<br /> Handy, Computer, Drucker & Co. <br />
 							Künstliche Intelligenz im Alltag, Datenschutz
 						</Button>
+						  */}
+						<Button type="button" className="services-button">
+							Dienstleistungen ansehen
+						</Button>
 					</a>
+					
+						<p className="home-intro">
+							Verständliche Hilfe bei Computer, Smartphone, Drucker,
+							Datenschutz und künstlicher Intelligenz.
+						</p>
 				</div>
 
 				<br />
