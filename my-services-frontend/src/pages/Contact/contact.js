@@ -63,10 +63,17 @@ const Contact = () => {
 							Sie wissen nicht, wie Sie Ihr Anliegen formulieren sollen? Kein Problem! <br />
 							Ich helfe Ihnen gerne dabei, Ihre Anfrage zu konkretisieren.
 							<div>
+								{/* TODO: für Fomular}
 								<p>
 									Sie erklären sich durch die Nutzung der unten aufgeführten Kontaktmöglichkeiten damit einverstanden,
 									daß Ihre Daten zur Bearbeitung Ihrer Nachricht <a href="#imprint">verarbeitet und gespeichert</a> werden.
 								</p>
+								*/}
+								Mit Nutzung der unten aufgeführten Kontaktmöglichkeiten werden die von Ihnen übermittelten Angaben
+								zur Bearbeitung Ihrer Anfrage verarbeitet. Rechtsgrundlage ist bei
+								vorvertraglichen oder vertraglichen Anfragen Art. 6 Abs. 1 lit. b DSGVO.
+								Bei allgemeinen Anfragen kann Art. 6 Abs. 1 lit. f DSGVO gelten.
+								Weitere Informationen finden Sie in der Datenschutzerklärung.
 							</div>
 							<h4>
 								{myEmail}
@@ -76,6 +83,13 @@ const Contact = () => {
 						<div>
 							Sie wissen bereits, was Sie möchten? <br />
 							Dann können Sie direkt einen Termin vereinbaren. <br /><br />
+
+
+							<p>
+								Durch die Buchung werden Name, E-Mail-Adresse, Telefonnummer,
+								Terminangaben und freiwillige Nachrichten an Cal.com übermittelt.
+								Weitere Informationen finden Sie in der Datenschutzerklärung.
+							</p>
 
 							<button data-cal-namespace="60min"
 								data-cal-link="ines-drebenstedt-lpbjo8/60min"
@@ -88,7 +102,7 @@ const Contact = () => {
 							</button>
 						</div>
 
-						{/*
+						{/* TODO: Kontaktformular
 						<p >
 							Ihre Anfrage wird schnellstmöglich beantwortet.
 						</p>

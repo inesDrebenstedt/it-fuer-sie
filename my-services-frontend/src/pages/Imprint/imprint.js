@@ -5,19 +5,24 @@ function Imprint() {
 	return (
 		<div className="imprint-page">
 			<h1>Impressum</h1>
-			<p>Angaben gemäß § 5 TMG:</p>
+			<p>Angaben gemäß § 5 DDG:</p>
+
+			<h2>Anbieterin</h2>
 			<p>
-				Dr. Ines Wagner-Drebenstedt<br />
+				Drebenstedt IT Services<br />
+				Inhaberin: Dr. Ines Wagner-Drebenstedt
+			</p>
+			<p>
 				Innsbrucker Str. 22<br />
 				63073 Offenbach am Main<br />
 			</p>
 			<p>Kontakt:<br />
-				E-Mail: {myEmail} <br />
-				Telefon: {businessPhone}<br />
+				E-Mail für Anfragen: {myEmail} <br />
+				Telefon für Anfragen: {businessPhone}<br />
 			</p>
-							<br />
+			<br />
 			<p>
-				<h5>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:</h5>
+				<h5>Verantwortlich für den Inhalt dieser Webseite gemäß § 18 Abs. 2 MStV:</h5>
 
 				Dr. Ines Wagner-Drebenstedt<br />
 				Innsbrucker Str. 22<br />
@@ -26,53 +31,138 @@ function Imprint() {
 				Telefon: {businessPhone}<br />
 			</p>
 
-			<div>
-				<br />
-				<h2>Datenschutzerklärung</h2>
 
-			</div>
 			<div className="data-protection">
 				<div>
-					Die Verarbeitung personenbezogener Daten erfolgt gemäß der Datenschutz-Grundverordnung (DSGVO) und den geltenden nationalen Datenschutzbestimmungen.<br />
-					<br />
-					<h4>Für die Datenverarbeitung auf dieser Webseite ist verantwortlich (Datenschutzbeauftragte):</h4><br />
-					<br />
-					Dr. Ines Wagner-Drebenstedt<br />
-					Innsbrucker Str. 22<br />
-					63073 Offenbach am Main<br />
-					<br />
-					<br />
-					<h4>Kontaktdaten des Seitenbetreibers & der Datenschutz-Verantwortlichen:</h4><br />
-					E-Mail: drebenstedt.it.services@gmail.com<br />
-					<br />
-					<br />
-					Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:<br />
-					Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
-					Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.<br />
-					<br />
 
-					Ihre Daten werden im Zuge der Vertragserfüllung vertraulich behandelt und nur dann an Dritte weitergegeben, 
-					wenn dies zur Erfüllung des Vertrages notwendig ist (z.B. Kartenzahlungsanbieter, Steuerberater, Buchhaltung).<br />
-					oder im Falle von Rechtsstreitigkeiten an unsere Rechtsvertretung bzw. das zuständige Gericht.<br />
-					<br />
-					Die Absicht, Ihre Daten ins Ausland zu übertragen besteht nicht.<br />
+					<h2>Datenschutzerklärung</h2>
+
 				</div>
-				
+				<div>
+					Die Verarbeitung personenbezogener Daten erfolgt gemäß der Datenschutz-Grundverordnung (DSGVO) und den geltenden nationalen Datenschutzbestimmungen.<br />
+
+					<h4>Verantwortliche für die Datenverarbeitung:</h4>
+
+					<p>
+						Dr. Ines Wagner-Drebenstedt
+						Innsbrucker Str. 22
+						63073 Offenbach am Main
+					</p>
+
+					<h4>Kontaktdaten der Seitenbetreiberin:</h4>
+					<p>
+						E-Mail: {businessEmail}
+					</p>
+
+					<p>
+						Telefon: {businessPhone}
+					</p>
+
+					<p>
+						Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:
+						Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
+						Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.
+					</p>
+					Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:
+					Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
+					Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.
+					<p>
+						Ihre Daten werden im Zuge der Vertragserfüllung vertraulich behandelt und nur dann an Dritte weitergegeben,
+						wenn dies zur Erfüllung des Vertrages notwendig ist (z.B. Kartenzahlungsanbieter, Steuerberater, Buchhaltung).<br />
+						oder im Falle von Rechtsstreitigkeiten an unsere Rechtsvertretung bzw. das zuständige Gericht.
+					</p>
+					<p>
+						Bei der Terminbuchung werden Daten in die vom Anbieter vorgesehenen
+						Verarbeitungsstandorte übermittelt, insbesondere in die USA und gegebenenfalls
+						das Vereinigte Königreich oder Irland.
+					</p>
+
+
+					<p>
+						Die Übermittlung in Staaten außerhalb der Europäischen Union erfolgt nur,
+						wenn die gesetzlichen Voraussetzungen erfüllt sind. Bei der Übermittlung in
+						die USA ist auf Grundlage des EU-US Data Privacy Framework eine Angemessenheit
+						nach Art. 45 DSGVO vorgesehen.
+					</p>
+
+				</div>
+
 				<div>
 					<h3>
-						
+
 					</h3>
 					<div>
-						Für die Online-Terminvereinbarung nutze ich den Dienst Cal.com der Cal.com, Inc., USA.<br />
+						<section className="legal-section" aria-labelledby="calcom-heading">
+							<h3 id="calcom-heading">Terminbuchung über Cal.com</h3>
 
-						Bei einer Terminbuchung werden die von Ihnen eingegebenen personenbezogenen Daten (insbesondere Name, E-Mail-Adresse, Telefonnummer, Terminangaben und freiwillige Nachrichten) verarbeitet.
-						KI, SMS, Video und Zahlungsabwicklung werden dafür nicht verwendet.<br />
-						Die Verarbeitung (Verarbeitungsorte: Überwiegend USA, teilweise Vereinigtes Königreich und Irland.) erfolgt zur Bearbeitung Ihrer Terminanfrage und zur Durchführung vorvertraglicher Maßnahmen gemäß Art. 6 Abs. 1 lit. b DSGVO.<br />
-						Cal.com verarbeitet diese Daten in unserem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags gemäß Art. 28 DSGVO.<br />
-						Eine Übermittlung personenbezogener Daten in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework (Angemessenheitsbeschluss gemäß Art. 45 DSGVO). <br />
-					</div>
-					<div>
-						Besondere Funktionen: .<br />
+							<p>
+								Durch die Buchung werden Name, E-Mail-Adresse, gegebenenfalls Telefonnummer,
+								Terminangaben und freiwillige Nachrichten an Cal.com übermittelt.
+								Einzelheiten finden Sie in der{" "}
+								<a href="#imprint">Datenschutzerklärung</a>.
+							</p>
+
+							<p>
+								Für die Online-Terminvereinbarung nutzen wir Cal.com.
+								Dabei werden insbesondere Name, E-Mail-Adresse, Telefonnummer,
+								gewünschter Termin und freiwillige Nachrichten verarbeitet.
+							</p>
+
+							<p>
+								Die Verarbeitung erfolgt zur Bearbeitung Ihrer Terminanfrage
+								und zur Durchführung vorvertraglicher Maßnahmen gemäß
+								Art. 6 Abs. 1 lit. b DSGVO.
+							</p>
+
+							<p>
+								Anbieter: Cal.com, Inc., USA, gegebenenfalls mit weiteren
+								Verarbeitungsorten in Großbritannien und Irland.
+							</p>
+
+							<p>Weitere Informationen zu Cal.com:</p>
+
+							<ul>
+								<li>
+									<a
+										href="https://cal.com/privacy"
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										Cal.com Privacy Policy
+									</a>
+								</li>
+								<li>
+									<a
+										href="https://cal.com/dpa"
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										Cal.com DPA
+									</a>
+								</li>
+								<li>
+									<a
+										href="https://trust.cal.com/subprocessors"
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										Cal.com-Unterauftragnehmer
+									</a>
+								</li>
+								<li>
+									<a
+										href="https://cal.com/docs/api-reference/v2/bookings/cancel-a-booking"
+										target="_blank"
+										rel="noopener noreferrer"
+									>
+										Cal.com-Buchung stornieren
+									</a>
+								</li>
+								<li>
+									Datenschutzkontakt: <a href="mailto:privacy@cal.com">privacy@cal.com</a>
+								</li>
+							</ul>
+						</section>
 					</div>
 				</div>
 
@@ -91,43 +181,40 @@ function Imprint() {
 					</ul>
 				</div>
 
-				<h4> Die Dauer der Speicherung Ihrer Daten erfolgt nach DSGVO (Art. 5 Abs. 1 lit. e) für folgende Zwecke:</h4>
-				<ol>
-					<li>Vertragserfüllung / Geschäftsbeziehung </li>
-					<ul className="sub-list">
-						<li>Daten werden solange gespeichert, wie der Vertrag aktiv ist.</li>
-						<li>Beispiel: Kundendaten für Lieferungen, Rechnungen etc.</li>
-					</ul>
+				<h3>Speicherdauer</h3>
 
-					<li>Aufbewahrungspflichten nach Handels- und Steuerrecht nach § 257 HGB, § 147 AO</li>
-					<ul className="sub-list">
-						<li>10 Jahre für Buchungsbelege, Rechnungen, Geschäftskorrespondenz</li>
-						<li>6 Jahre für empfangene Handelsbriefe</li>
-					</ul>
+				<p>
+					Personenbezogene Daten werden nur so lange gespeichert, wie dies für
+					die Bearbeitung der jeweiligen Anfrage oder für eine bestehende
+					Geschäftsbeziehung erforderlich ist. Danach werden sie gelöscht,
+					sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
+				</p>
 
-					<li>Rechtliche Ansprüche / Gewährleistung bsetehen für</li>
-					<ul className="sub-list">
-						<li>die Vertragserfüllung</li>
-						<li>2 Jahre lang für Mängel, fehlerhafte Abrechnung</li>
-						<li>Steuer-/Buchhaltungspflichten</li>
-						<li>Marketing / Newsletter,
-							solange Einwilligung besteht oder bis Widerruf.</li>
-					</ul>
+				<h4>Kontaktanfragen</h4>
+				<p>
+					Anfragen werden für die Dauer der Bearbeitung und danach nur so lange
+					gespeichert, wie dies für Rückfragen, Nachweiszwecke oder gesetzliche
+					Aufbewahrungspflichten erforderlich ist.
+				</p>
 
-					<li>Aufbewahrungspflichten nach Handels- und Steuerrecht </li>
-					<ul className="sub-list">
-						<li>10 Jahre für Buchungsbelege, Rechnungen, Geschäftskorrespondenz</li>
-						<li>6 Jahre für empfangene Handelsbriefe</li>
-					</ul>
+				<h4>Terminbuchungen</h4>
+				<p>
+					Termin- und Kontaktdaten werden für die Terminabwicklung sowie etwaige
+					Vertrags- oder Nachweispflichten gespeichert und danach gelöscht, sobald
+					der Zweck entfällt.
+				</p>
 
+				<h4>Rechnungs- und Steuerunterlagen</h4>
+				<p>
+					Rechnungen, Buchungsbelege und steuerrelevante Unterlagen werden nach den
+					jeweiligen handels- und steuerrechtlichen Aufbewahrungsfristen gespeichert.
+				</p>
 
-					Einwilligung
-
-					Wenn die Daten nur auf Basis einer Einwilligung gespeichert werden,
-					endet die Speicherung, sobald die Einwilligung widerrufen wird.
-				</ol>
-
-
+				<h4>Daten aus Einwilligungen</h4>
+				<p>
+					Daten, die ausschließlich auf Grundlage einer Einwilligung verarbeitet
+					werden, werden bis zum Widerruf oder Wegfall des Zwecks gespeichert.
+				</p>
 			</div>
 		</div>
 	);
