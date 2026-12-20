@@ -2,221 +2,349 @@ import './imprint.scss';
 import { businessEmail, myEmail, businessPhone } from '../Home/home';
 
 function Imprint() {
-	return (
-		<div className="imprint-page">
-			<h1>Impressum</h1>
-			<p>Angaben gemäß § 5 DDG:</p>
+    return (
+        <main className="imprint-page">
+            <h1>Impressum</h1>
 
-			<h2>Anbieterin</h2>
-			<p>
-				Drebenstedt IT Services<br />
-				Inhaberin: Dr. Ines Wagner-Drebenstedt
-			</p>
-			<p>
-				Innsbrucker Str. 22<br />
-				63073 Offenbach am Main<br />
-			</p>
-			<p>Kontakt:<br />
-				E-Mail für Anfragen: {myEmail} <br />
-				Telefon für Anfragen: {businessPhone}<br />
-			</p>
-			<br />
-			<p>
-				<h5>Verantwortlich für den Inhalt dieser Webseite gemäß § 18 Abs. 2 MStV:</h5>
+            <section aria-labelledby="provider-heading">
+                <h2 id="provider-heading">Angaben gemäß § 5 DDG</h2>
 
-				Dr. Ines Wagner-Drebenstedt<br />
-				Innsbrucker Str. 22<br />
-				63073 Offenbach am Main<br />
-				E-Mail: {businessEmail} <br />
-				Telefon: {businessPhone}<br />
-			</p>
+                <p>
+                    Drebenstedt IT Services<br />
+                    Inhaberin: Dr. Ines Wagner-Drebenstedt
+                </p>
 
+                <address>
+                    Innsbrucker Str. 22<br />
+                    63073 Offenbach am Main
+                </address>
 
-			<div className="data-protection">
-				<div>
+                <p>
+                    E-Mail: {myEmail}<br />
+                    Telefon: {businessPhone}
+                </p>
+            </section>
 
-					<h2>Datenschutzerklärung</h2>
+            <section aria-labelledby="content-responsibility-heading">
+                <h2 id="content-responsibility-heading">
+                    Verantwortlich für den Inhalt
+                </h2>
 
-				</div>
-				<div>
-					Die Verarbeitung personenbezogener Daten erfolgt gemäß der Datenschutz-Grundverordnung (DSGVO) und den geltenden nationalen Datenschutzbestimmungen.<br />
+                <p>
+                    Gemäß § 18 Abs. 2 MStV:<br />
+                    Dr. Ines Wagner-Drebenstedt<br />
+                    Innsbrucker Str. 22<br />
+                    63073 Offenbach am Main<br />
+                    E-Mail: {businessEmail}<br />
+                    Telefon: {businessPhone}
+                </p>
+            </section>
 
-					<h4>Verantwortliche für die Datenverarbeitung:</h4>
+            <section
+                className="data-protection"
+                aria-labelledby="privacy-heading"
+            >
+                <h2 id="privacy-heading">Datenschutzerklärung</h2>
 
-					<p>
-						Dr. Ines Wagner-Drebenstedt
-						Innsbrucker Str. 22
-						63073 Offenbach am Main
-					</p>
+                <p>
+                    Der Schutz Ihrer personenbezogenen Daten ist uns wichtig.
+                    Wir verarbeiten personenbezogene Daten ausschließlich im Rahmen
+                    der Datenschutz-Grundverordnung (DSGVO) und der geltenden
+                    deutschen Datenschutzgesetze.
+                </p>
 
-					<h4>Kontaktdaten der Seitenbetreiberin:</h4>
-					<p>
-						E-Mail: {businessEmail}
-					</p>
+                <h3>Verantwortlicher</h3>
+                <p>
+                    Dr. Ines Wagner-Drebenstedt<br />
+                    Drebenstedt IT Services<br />
+                    Innsbrucker Str. 22<br />
+                    63073 Offenbach am Main<br />
+                    E-Mail: {businessEmail}<br />
+                    Telefon: {businessPhone}
+                </p>
 
-					<p>
-						Telefon: {businessPhone}
-					</p>
+                <h3>Zwecke der Datenverarbeitung</h3>
+                <p>
+                    Wir verarbeiten personenbezogene Daten insbesondere zur
+                    Bereitstellung dieser Website, zur Beantwortung von Anfragen,
+                    zur Terminabwicklung, zur Vertragserfüllung und zur Erfüllung
+                    gesetzlicher Buchhaltungs- und Aufbewahrungspflichten.
+                </p>
 
-					<p>
-						Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:
-						Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
-						Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.
-					</p>
-					Die Zwecke, für die Daten auf dieser Webseite verarbeitet werden:
-					Zurverfügungstellung der angebotenen Dienstleistungen, des Onlineangebotes, sowie seiner Funktionen und Inhalte.<br />
-					Korrespondenz mit Nutzern zum Zwecke der Vertragsabwicklung und Beantwortung von Anfragen.
-					<p>
-						Ihre Daten werden im Zuge der Vertragserfüllung vertraulich behandelt und nur dann an Dritte weitergegeben,
-						wenn dies zur Erfüllung des Vertrages notwendig ist (z.B. Kartenzahlungsanbieter, Steuerberater, Buchhaltung).<br />
-						oder im Falle von Rechtsstreitigkeiten an unsere Rechtsvertretung bzw. das zuständige Gericht.
-					</p>
-					<p>
-						Bei der Terminbuchung werden Daten in die vom Anbieter vorgesehenen
-						Verarbeitungsstandorte übermittelt, insbesondere in die USA und gegebenenfalls
-						das Vereinigte Königreich oder Irland.
-					</p>
+                <h3>Verarbeitete Daten</h3>
+                <p>
+                    Je nach Anlass können insbesondere folgende Daten verarbeitet werden:
+                </p>
 
+                <ul>
+                    <li>Name</li>
+                    <li>E-Mail-Adresse</li>
+                    <li>Telefonnummer</li>
+                    <li>Inhalt der Nachricht</li>
+                    <li>Termin- und Buchungsdaten</li>
+                    <li>Rechnungs- und Vertragsdaten</li>
+                    <li>
+                        Technische Daten beim Websiteaufruf, insbesondere IP-Adresse,
+                        Uhrzeit, Browserinformationen und aufgerufene Seiten
+                    </li>
+                </ul>
 
-					<p>
-						Die Übermittlung in Staaten außerhalb der Europäischen Union erfolgt nur,
-						wenn die gesetzlichen Voraussetzungen erfüllt sind. Bei der Übermittlung in
-						die USA ist auf Grundlage des EU-US Data Privacy Framework eine Angemessenheit
-						nach Art. 45 DSGVO vorgesehen.
-					</p>
+                <h3>Rechtsgrundlagen</h3>
+                <ul>
+                    <li>
+                        Art. 6 Abs. 1 lit. b DSGVO für Anfragen, Terminbuchungen,
+                        Vertragsvorbereitung und Vertragserfüllung
+                    </li>
+                    <li>
+                        Art. 6 Abs. 1 lit. c DSGVO für gesetzliche
+                        Buchhaltungs- und Aufbewahrungspflichten
+                    </li>
+                    <li>
+                        Art. 6 Abs. 1 lit. f DSGVO für die technische Bereitstellung
+                        der Website und zur Wahrung berechtigter Interessen
+                    </li>
+                    <li>
+                        Art. 6 Abs. 1 lit. a DSGVO bei einer gesonderten Einwilligung
+                    </li>
+                </ul>
 
-				</div>
+                <h3>Empfänger personenbezogener Daten</h3>
+                <p>
+                    Zur Vertragsabwicklung und Verwaltung werden personenbezogene Daten
+                    nur an notwendige Empfänger weitergegeben. Dazu können je nach
+                    Vorgang gehören:
+                </p>
 
-				<div>
-					<h3>
+                <ul>
+                    <li>Hosting- und IT-Dienstleister</li>
+                    <li>Zahlungsdienstleister, sofern tatsächlich eingesetzt</li>
+                    <li>Steuerberater und Buchhaltungsdienstleister</li>
+                    <li>Rechtsvertretung oder zuständige Gerichte bei Rechtsstreitigkeiten</li>
+                    <li>
+                        Auftragsverarbeiter wie Buchungs-, E-Mail- oder
+                        Kommunikationsdienstleister
+                    </li>
+                </ul>
 
-					</h3>
-					<div>
-						<section className="legal-section" aria-labelledby="calcom-heading">
-							<h3 id="calcom-heading">Terminbuchung über Cal.com</h3>
+                <h3>Hosting und Serverdaten</h3>
+                <p>
+                    Beim Aufruf dieser Website können technisch erforderliche Daten
+                    in Serverprotokollen verarbeitet werden. Dazu zählen insbesondere
+                    die IP-Adresse, der Zeitpunkt des Zugriffs, die aufgerufene Seite,
+                    der verwendete Browser sowie der HTTP-Statuscode.
+                </p>
 
-							<p>
-								Durch die Buchung werden Name, E-Mail-Adresse, gegebenenfalls Telefonnummer,
-								Terminangaben und freiwillige Nachrichten an Cal.com übermittelt.
-								Einzelheiten finden Sie in der{" "}
-								<a href="#imprint">Datenschutzerklärung</a>.
-							</p>
+                <p>
+                    Die Verarbeitung erfolgt zur Bereitstellung der Website, zur
+                    Sicherheitskontrolle und zur Fehleranalyse auf Grundlage von
+                    Art. 6 Abs. 1 lit. f DSGVO.
+                </p>
 
-							<p>
-								Für die Online-Terminvereinbarung nutzen wir Cal.com.
-								Dabei werden insbesondere Name, E-Mail-Adresse, Telefonnummer,
-								gewünschter Termin und freiwillige Nachrichten verarbeitet.
-							</p>
+                <h3>E-Mail- und Kontaktanfragen</h3>
+                <p>
+                    Wenn Sie uns per E-Mail oder über ein Kontaktformular kontaktieren,
+                    werden Ihre Angaben einschließlich der übermittelten Kontaktdaten
+                    zur Bearbeitung der Anfrage und für mögliche Anschlussfragen
+                    verarbeitet.
+                </p>
 
-							<p>
-								Die Verarbeitung erfolgt zur Bearbeitung Ihrer Terminanfrage
-								und zur Durchführung vorvertraglicher Maßnahmen gemäß
-								Art. 6 Abs. 1 lit. b DSGVO.
-							</p>
+                <p>
+                    Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b
+                    bzw. lit. f DSGVO. Die Daten werden gelöscht, sobald die Anfrage
+                    vollständig bearbeitet wurde und keine gesetzlichen
+                    Aufbewahrungspflichten oder berechtigten Nachweispflichten bestehen.
+                </p>
 
-							<p>
-								Anbieter: Cal.com, Inc., USA, gegebenenfalls mit weiteren
-								Verarbeitungsorten in Großbritannien und Irland.
-							</p>
+                <section
+                    className="legal-section"
+                    aria-labelledby="calcom-heading"
+                >
+                    <h3 id="calcom-heading">
+                        Terminbuchung über Cal.com
+                    </h3>
 
-							<p>Weitere Informationen zu Cal.com:</p>
+                    <p>
+                        Für die Online-Terminvereinbarung nutzen wir Cal.com.
+                        Dabei werden insbesondere Name, E-Mail-Adresse,
+                        gegebenenfalls Telefonnummer, gewünschter Termin,
+                        Terminart und freiwillige Nachrichten verarbeitet.
+                    </p>
 
-							<ul>
-								<li>
-									<a
-										href="https://cal.com/privacy"
-										target="_blank"
-										rel="noopener noreferrer"
-									>
-										Cal.com Privacy Policy
-									</a>
-								</li>
-								<li>
-									<a
-										href="https://cal.com/dpa"
-										target="_blank"
-										rel="noopener noreferrer"
-									>
-										Cal.com DPA
-									</a>
-								</li>
-								<li>
-									<a
-										href="https://trust.cal.com/subprocessors"
-										target="_blank"
-										rel="noopener noreferrer"
-									>
-										Cal.com-Unterauftragnehmer
-									</a>
-								</li>
-								<li>
-									<a
-										href="https://cal.com/docs/api-reference/v2/bookings/cancel-a-booking"
-										target="_blank"
-										rel="noopener noreferrer"
-									>
-										Cal.com-Buchung stornieren
-									</a>
-								</li>
-								<li>
-									Datenschutzkontakt: <a href="mailto:privacy@cal.com">privacy@cal.com</a>
-								</li>
-							</ul>
-						</section>
-					</div>
-				</div>
+                    <p>
+                        Die Verarbeitung erfolgt zur Bearbeitung Ihrer Terminanfrage,
+                        zur Terminabwicklung und zur Durchführung vorvertraglicher
+                        Maßnahmen gemäß Art. 6 Abs. 1 lit. b DSGVO.
+                    </p>
 
-				<div className='data-protection user-rights'>
+                    <p>
+                        Anbieter ist Cal.com, Inc. Je nach Vertrag, Infrastruktur und
+                        Einstellungen können Daten in Drittstaaten verarbeitet werden,
+                        insbesondere in den USA. Eine Übermittlung erfolgt nur, wenn
+                        die Voraussetzungen der DSGVO erfüllt sind, insbesondere
+                        eine Angemessenheitsentscheidung nach Art. 45 DSGVO oder
+                        geeignete Garantien nach Art. 46 DSGVO.
+                    </p>
 
-					<h3>Welche Rechte stehen Ihnen zu, wenn ich Ihre Daten verarbeite?</h3>
-					<ul>
-						<li>Recht auf Auskunft</li>
-						<li>Recht auf Berichtigung</li>
-						<li>Recht auf Löschung</li>
-						<li>Recht auf Einschränkung der Verarbeitung</li>
-						<li>Recht auf Datenübertragbarkeit</li>
-						<li>Widerspruchsrecht</li>
-						<li>Recht auf Widerruf der Einwilligung</li>
-						<li>Beschwerderecht bei der Aufsichtsbehörde</li>
-					</ul>
-				</div>
+                    <p>
+                        Sie können Termine über den jeweiligen Stornierungs- oder
+                        Aktionslink in Ihrer Buchungsbestätigung verwalten.
+                    </p>
 
-				<h3>Speicherdauer</h3>
+                    <p>Weitere Informationen zu Cal.com:</p>
 
-				<p>
-					Personenbezogene Daten werden nur so lange gespeichert, wie dies für
-					die Bearbeitung der jeweiligen Anfrage oder für eine bestehende
-					Geschäftsbeziehung erforderlich ist. Danach werden sie gelöscht,
-					sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
-				</p>
+                    <ul>
+                        <li>
+                            <a
+                                href="https://cal.com/privacy"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Cal.com Privacy Policy
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://cal.com/dpa"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Cal.com DPA
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://trust.cal.com/subprocessors"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Cal.com-Unterauftragnehmer
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://cal.com/docs/api-reference/v2/bookings/cancel-a-booking"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Technische Dokumentation zur Stornierung einer Buchung
+                            </a>
+                        </li>
+                        <li>
+                            Datenschutzkontakt:
+                            {' '}
+                            <a href="mailto:privacy@cal.com">
+                                privacy@cal.com
+                            </a>
+                        </li>
+                    </ul>
+                </section>
 
-				<h4>Kontaktanfragen</h4>
-				<p>
-					Anfragen werden für die Dauer der Bearbeitung und danach nur so lange
-					gespeichert, wie dies für Rückfragen, Nachweiszwecke oder gesetzliche
-					Aufbewahrungspflichten erforderlich ist.
-				</p>
+                <section
+                    className="data-protection user-rights"
+                    aria-labelledby="rights-heading"
+                >
+                    <h3 id="rights-heading">
+                        Ihre Rechte
+                    </h3>
 
-				<h4>Terminbuchungen</h4>
-				<p>
-					Termin- und Kontaktdaten werden für die Terminabwicklung sowie etwaige
-					Vertrags- oder Nachweispflichten gespeichert und danach gelöscht, sobald
-					der Zweck entfällt.
-				</p>
+                    <ul>
+                        <li>
+                            Recht auf Auskunft über verarbeitete personenbezogene Daten
+                        </li>
+                        <li>Recht auf Berichtigung unrichtiger Daten</li>
+                        <li>Recht auf Löschung der Daten</li>
+                        <li>Recht auf Einschränkung der Verarbeitung</li>
+                        <li>Recht auf Datenübertragbarkeit</li>
+                        <li>Recht auf Widerspruch gegen die Verarbeitung</li>
+                        <li>
+                            Recht auf Widerruf einer bereits erteilten Einwilligung
+                        </li>
+                        <li>
+                            Recht auf Beschwerde bei einer zuständigen
+                            Datenschutzaufsichtsbehörde
+                        </li>
+                    </ul>
 
-				<h4>Rechnungs- und Steuerunterlagen</h4>
-				<p>
-					Rechnungen, Buchungsbelege und steuerrelevante Unterlagen werden nach den
-					jeweiligen handels- und steuerrechtlichen Aufbewahrungsfristen gespeichert.
-				</p>
+                    <p>
+                        Bei Fragen zu Ihren Rechten wenden Sie sich an:
+                        {' '}
+                        <a href={`mailto:${businessEmail}`}>
+                            {businessEmail}
+                        </a>
+                    </p>
+                </section>
 
-				<h4>Daten aus Einwilligungen</h4>
-				<p>
-					Daten, die ausschließlich auf Grundlage einer Einwilligung verarbeitet
-					werden, werden bis zum Widerruf oder Wegfall des Zwecks gespeichert.
-				</p>
-			</div>
-		</div>
-	);
+                <h3>Speicherdauer</h3>
+
+                <p>
+                    Personenbezogene Daten werden nur so lange gespeichert, wie dies
+                    für den jeweiligen Verarbeitungszweck erforderlich ist oder
+                    gesetzliche Aufbewahrungspflichten bestehen.
+                </p>
+
+                <h4>Kontaktanfragen</h4>
+                <p>
+                    Anfragen werden für die Dauer der Bearbeitung und danach nur so
+                    lange gespeichert, wie dies für Rückfragen, Nachweiszwecke oder
+                    gesetzliche Aufbewahrungsfristen erforderlich ist.
+                </p>
+
+                <h4>Terminbuchungen</h4>
+                <p>
+                    Termin- und Kontaktdaten werden für die Terminabwicklung sowie
+                    etwaige Vertrags- oder Nachweispflichten gespeichert und
+                    anschließend gelöscht oder anonymisiert.
+                </p>
+
+                <h4>Rechnungs- und Steuerunterlagen</h4>
+                <p>
+                    Rechnungen, Buchungsbelege und steuerrelevante Unterlagen werden
+                    nach den jeweils geltenden handels- und steuerrechtlichen
+                    Aufbewahrungsfristen gespeichert.
+                </p>
+
+                <h4>Daten aus Einwilligungen</h4>
+                <p>
+                    Daten, die ausschließlich auf Grundlage einer Einwilligung
+                    verarbeitet werden, werden bis zum Widerruf oder Wegfall des
+                    Verarbeitungszwecks gespeichert.
+                </p>
+
+                <h3>Cookies</h3>
+                <p>
+                    Diese Website verwendet einen technisch notwendigen
+                    Zustimmungs-Cookie. Der Cookie speichert, ob die
+                    Cookie-Information bestätigt wurde. Die Speicherdauer beträgt
+                    bis zu 365 Tage.
+                </p>
+
+                <p>
+                    Die Information kann jederzeit durch Löschen des Browser-Cookies
+                    zurückgesetzt werden.
+                </p>
+
+                <h3>Zuständige Aufsichtsbehörde</h3>
+                <p>
+                    Sie haben das Recht, sich bei einer zuständigen Datenschutz-
+                    aufsichtsbehörde zu beschweren. Die für Ihren Wohnsitz oder
+                    Ihre Tätigkeit zuständige Behörde kann über die Website der
+                    Landesdatenschutzkonferenz ermittelt werden:
+                    {' '}
+                    <a
+                        href="https://www.datenschutzkonferenz-online.de/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Datenschutzaufsichtsbehörden in Deutschland
+                    </a>
+                </p>
+
+                <p>
+                    Stand: 20. Dezember 2026
+                </p>
+            </section>
+        </main>
+    );
 }
+
 export default Imprint;

@@ -40,7 +40,7 @@ function About() {
 					</p></div>
 				<div className="about-block">
 					<p>
-						Als ehrenamtliche IT-Beraterin in Frankfurt am Main konnte ich seit 2022 vielen Menschen,
+						Als ehrenamtliche IT-Beraterin in Frankfurt am Main (u.a. in der Henry und Emma-Budge Stiftung) konnte ich seit 2022 vielen Menschen,
 						darunter vielen Seniorinnen und Senioren, bei der Lösung ihrer technischen Probleme unterstützen. <br />
 						Damit konnte ich ihnen helfen, die digitale Welt besser zu verstehen.
 					</p></div>
