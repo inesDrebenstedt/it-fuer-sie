@@ -30,6 +30,12 @@ function Home() {
 							</div>
 				<h2>IT-Hilfe für Computer, Smartphone & Co.</h2>
 
+				<p className="phone-paragraph">
+					<FaPhone className="fa-icon phone-icon" />
+					{businessPhone}
+				</p>
+
+
 				<h3>
 					Persönliche IT-Unterstützung in Offenbach und im Rhein-Main-Gebiet
 				</h3>

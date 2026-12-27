@@ -85,17 +85,17 @@ const Contact = () => {
 								className="booking-button">
 								Termin buchen
 							</a>
-							
-														<div className='contact-description-italic'>
+
+							<div className='contact-description-italic'>
 								{/* TODO: für Fomular}
 								<p>
 									Sie erklären sich durch die Nutzung der unten aufgeführten Kontaktmöglichkeiten damit einverstanden,
 									daß Ihre Daten zur Bearbeitung Ihrer Nachricht <a href="#imprint">verarbeitet und gespeichert</a> werden.
 								</p>
 								*/}
-								Wenn Sie auf "Termin buchen" klicken, werden Sie zu Cal.com weitergeleitet. 
-								Die dort von Ihnen eingegebenen Angaben 
-								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten) 
+								Wenn Sie auf "Termin buchen" klicken, werden Sie zu Cal.com weitergeleitet.
+								Die dort von Ihnen eingegebenen Angaben
+								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten)
 								werden von Cal.com verarbeitet und zur Bearbeitung Ihrer Anfrage an uns übermittelt.
 								Mit Nutzung der aufgeführten Kontaktmöglichkeiten werden die von Ihnen übermittelten Angaben
 								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten)
