@@ -6,7 +6,7 @@ import LogoGreyhouse from '../../assets/LogoGreyhouse.png';
 
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";
-export const businessPhone = "+49 15569705326";
+export const businessPhone = "+49 155 6970 5326";
 
 function Home() {
 	return (
