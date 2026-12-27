@@ -29,7 +29,7 @@ function Pricing() {
 			),
 			description: 'Persönliche Hilfe bei technischen Problemen und digitalen Geräten.',
 			features: [
-				'Hilfe vor Ort oder remote',
+				'Hilfe vor Ort',
 				'Einrichtung und Fehlersuche',
 				'Verständliche Erklärung',
 				'Unterstützung auf Augenhöhe',
