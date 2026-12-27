@@ -15,7 +15,7 @@ function Pricing() {
 			],
 		},
 		{
-			title: 'IT-Unterstützung',
+			title: 'IT-Hilfe',
 			subtitle: 'Für konkrete Anliegen',
 			price: 'ab 80 € / h',
 			period: (
