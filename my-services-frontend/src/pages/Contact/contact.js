@@ -4,7 +4,7 @@ import Button from '../../components/Button/button';
 //Webpack / Vite takes all imported CSS files and injects them into the single global CSS bundle at runtime:
 import { getCalApi } from "@calcom/embed-react";
 import { useEffect } from "react";
-import { myEmail } from '../Home/home';
+import { myEmail, businessPhone } from '../Home/home';
 
 
 const Contact = () => {
@@ -58,48 +58,52 @@ const Contact = () => {
 						</h1>
 
 						<br />
+						<div className='contact-description'>
+							<p>
+								Schreiben Sie mir unverbindlich Ihr Anliegen. Ich werde mich schnellstmöglich bei Ihnen melden.
+							</p>
+							<p>
+								Sie wissen nicht, wie Sie Ihr Anliegen formulieren sollen? Kein Problem!
+								Ich helfe Ihnen gerne dabei, Ihre Anfrage zu konkretisieren.
+							</p>
+
+
+						</div>
+						<h3>
+							{myEmail}
+						</h3>
+						<h3>
+							{businessPhone}
+						</h3>
 						<div>
-							Schreiben Sie mir unverbindlich Ihr Anliegen. Ich werde mich schnellstmöglich bei Ihnen melden.<br />
-							Sie wissen nicht, wie Sie Ihr Anliegen formulieren sollen? Kein Problem! <br />
-							Ich helfe Ihnen gerne dabei, Ihre Anfrage zu konkretisieren.
-							<div>
+							Sie wissen bereits, was Sie möchten? <br />
+							Dann können Sie direkt einen Termin vereinbaren. <br /><br />
+
+							<a href="https://cal.com/ines-drebenstedt-lpbjo8/60min"
+								target="_blank"
+								rel="noopener noreferrer"
+								className="booking-button">
+								Termin buchen
+							</a>
+							
+														<div className='contact-description-italic'>
 								{/* TODO: für Fomular}
 								<p>
 									Sie erklären sich durch die Nutzung der unten aufgeführten Kontaktmöglichkeiten damit einverstanden,
 									daß Ihre Daten zur Bearbeitung Ihrer Nachricht <a href="#imprint">verarbeitet und gespeichert</a> werden.
 								</p>
 								*/}
-								Mit Nutzung der unten aufgeführten Kontaktmöglichkeiten werden die von Ihnen übermittelten Angaben
-								zur Bearbeitung Ihrer Anfrage verarbeitet. Rechtsgrundlage ist bei
-								vorvertraglichen oder vertraglichen Anfragen Art. 6 Abs. 1 lit. b DSGVO.
+								Wenn Sie auf "Termin buchen" klicken, werden Sie zu Cal.com weitergeleitet. 
+								Die dort von Ihnen eingegebenen Angaben 
+								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten) 
+								werden von Cal.com verarbeitet und zur Bearbeitung Ihrer Anfrage an uns übermittelt.
+								Mit Nutzung der aufgeführten Kontaktmöglichkeiten werden die von Ihnen übermittelten Angaben
+								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten)
+								zur Bearbeitung Ihrer Anfrage verarbeitet und an web.de sowie Cal.com übermittelt.
+								Rechtsgrundlage ist bei vorvertraglichen oder vertraglichen Anfragen Art. 6 Abs. 1 lit. b DSGVO.
 								Bei allgemeinen Anfragen kann Art. 6 Abs. 1 lit. f DSGVO gelten.
-								Weitere Informationen finden Sie in der Datenschutzerklärung.
+								Weitere Informationen finden Sie in der <a href="#datenschutz">Datenschutzerklärung</a>.
 							</div>
-							<h4>
-								{myEmail}
-							</h4>
-
-						</div>
-						<div>
-							Sie wissen bereits, was Sie möchten? <br />
-							Dann können Sie direkt einen Termin vereinbaren. <br /><br />
-
-
-							<p>
-								Durch die Buchung werden Name, E-Mail-Adresse, Telefonnummer,
-								Terminangaben und freiwillige Nachrichten an Cal.com übermittelt.
-								Weitere Informationen finden Sie in der Datenschutzerklärung.
-							</p>
-
-							<button data-cal-namespace="60min"
-								data-cal-link="ines-drebenstedt-lpbjo8/60min"
-								data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
-								className="booking-button"
-							>
-								<h4>
-									Termin buchen
-								</h4>
-							</button>
 						</div>
 
 						{/* TODO: Kontaktformular

@@ -2,6 +2,7 @@ import React from 'react';
 import { FaPhone, FaEnvelope } from 'react-icons/fa';
 import './home.scss';
 import Button from '../../components/Button/button';
+import LogoGreyhouse from '../../assets/LogoGreyhouse.png';
 
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";
@@ -11,7 +12,22 @@ function Home() {
 	return (
 		<div>
 			<div className="home-section">
-				<h1><em>IT für Sie!</em></h1>
+							<div style={{
+								maxWidth: '20%',
+								display: 'flex',
+								justifyContent: 'center',
+							}}>
+								<span>
+										<img
+											className="company-logo"
+											src={LogoGreyhouse}
+											alt="Logo von Drebenstedt IT Services"
+											title="IT für Sie!"
+											loading="lazy"
+											decoding="async"
+										/>
+								</span>
+							</div>
 				<h2>IT-Hilfe für Computer, Smartphone & Co.</h2>
 
 				<h3>

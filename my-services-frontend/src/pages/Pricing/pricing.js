@@ -17,10 +17,12 @@ function Pricing() {
 		{
 			title: 'IT-Unterstützung',
 			subtitle: 'Für konkrete Anliegen',
-			price: 'ab 80 €',
+			price: 'ab 80 € / h',
 			period: (
 				<>
-					pro 60 Minuten
+					<span style={{ fontSize: '0.8em' }}>
+	+20 € je weitere <br /> angefangene Viertelstunde
+</span>
 					<br />
 					zzgl. 30 € Anfahrtskosten
 				</>
@@ -99,12 +101,18 @@ function Pricing() {
 
 			<div className="pricing-assurance">
 				<p>
-					<strong>Vorab transparent:</strong> Umfang, Dauer und mögliche
+					<strong>Vorab transparent:</strong> <br />
+					Umfang, Dauer und mögliche
 					Zusatzkosten werden vor Beginn besprochen.
 				</p>
 				<p>
-					<strong>Keine versteckten Kosten:</strong> Zusätzliche Leistungen
+					<strong>Keine versteckten Kosten:</strong> <br />
+					Zusätzliche Leistungen
 					werden nur nach vorheriger Abstimmung durchgeführt.
+				</p>
+				<p>
+					<strong>Zahlungsarten:</strong> <br />
+					Vor Ort Barzahlung, <br /> Kartenzahlung<br /> mit Beleg/Rechnung.
 				</p>
 			</div>
 		</section>

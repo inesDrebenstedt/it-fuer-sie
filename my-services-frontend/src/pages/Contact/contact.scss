@@ -130,3 +130,19 @@
 	margin: 0;
 	line-height: 1.25;
 }
+
+.contact-description {
+    display: block;
+    max-width: 100%;
+    margin: 32px auto;
+    text-align: justify;
+}
+
+.contact-description-italic {
+	display: block;
+	max-width: 100%;
+	margin: 32px auto;
+	text-align: justify;
+	font-style: italic;
+	color: #465563;
+}
