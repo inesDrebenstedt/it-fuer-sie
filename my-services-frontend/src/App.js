@@ -7,6 +7,7 @@ import About from './pages/About/about';
 import Pricing from './pages/Pricing/pricing';
 import Contact from './pages/Contact/contact';
 import Imprint from './pages/Imprint/imprint';
+import GeneralTermsOfService from './pages/GeneralTermsOfService/gts';
 import Footer from './components/Footer/footer';
 
 function App() {
@@ -25,7 +26,7 @@ function App() {
 			<section id="about" className="section">
 				<About />
 			</section>
-			
+
 			<section id="pricing" className="section">
 				<Pricing />
 			</section>
@@ -36,6 +37,10 @@ function App() {
 
 			<section id="imprint" className="section">
 				<Imprint />
+			</section>
+
+			<section id="gts" className="section">
+				<GeneralTermsOfService />
 			</section>
 			<Footer />
 		</div>

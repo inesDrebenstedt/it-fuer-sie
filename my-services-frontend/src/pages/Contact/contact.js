@@ -85,7 +85,7 @@ const Contact = () => {
 								className="booking-button">
 								Termin buchen
 							</a>
-
+							<br />
 							<div className='contact-description-italic'>
 								{/* TODO: für Fomular}
 								<p>
@@ -93,9 +93,9 @@ const Contact = () => {
 									daß Ihre Daten zur Bearbeitung Ihrer Nachricht <a href="#imprint">verarbeitet und gespeichert</a> werden.
 								</p>
 								*/}
-								Wenn Sie auf "Termin buchen" klicken, werden Sie zu Cal.com weitergeleitet.
+								Wenn Sie auf "Termin buchen" klicken, stimmen Sie meinen <a href="#gts"> Allgemeinen Geschäftsbedingungen</a>{" "}
+								 zu und werden für die Kalenderbuchung zu Cal.com weitergeleitet.
 								Die dort von Ihnen eingegebenen Angaben
-								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten)
 								werden von Cal.com verarbeitet und zur Bearbeitung Ihrer Anfrage an uns übermittelt.
 								Mit Nutzung der aufgeführten Kontaktmöglichkeiten werden die von Ihnen übermittelten Angaben
 								(Name, E-Mail-Adresse, Telefonnummer, Adresse, Terminangaben und freiwillige Nachrichten)

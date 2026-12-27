@@ -29,6 +29,7 @@ function Navbar() {
 				<a href="#pricing">Preise</a>
 				<a href="#contact">Kontakt</a>
 				<a href="#imprint">Impressum</a>
+				<a href="#gts">AGB</a>
 			</div>
 		</nav>
 	);
