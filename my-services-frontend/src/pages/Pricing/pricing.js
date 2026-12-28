@@ -111,6 +111,10 @@ function Pricing() {
 					werden nur nach vorheriger Abstimmung durchgeführt.
 				</p>
 				<p>
+					<strong>Versichertes, eingetragenes Gewerbe:</strong> <br />
+					Mein Gewerbe ist ordnungsgemäß angemeldet und haftpflichtversichert.
+				</p>
+				<p>
 					<strong>Zahlungsarten:</strong> <br />
 					Vor Ort Barzahlung, <br /> Kartenzahlung<br /> mit Beleg/Rechnung.
 				</p>
