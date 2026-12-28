@@ -1,4 +1,4 @@
-import MyFace from '../../assets/MyFace.png'
+import MyFace from '../../assets/pictures/MyFace.png'
 import './about.scss'
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import Button from '../../components/Button/button';

@@ -2,7 +2,7 @@ import React from 'react';
 import { FaPhone, FaEnvelope } from 'react-icons/fa';
 import './home.scss';
 import Button from '../../components/Button/button';
-import LogoGreyhouse from '../../assets/LogoGreyhouse.png';
+import LogoGreyhouse from '../../assets/pictures/LogoGreyhouse.png';
 
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
 export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64) + "gmail.com";

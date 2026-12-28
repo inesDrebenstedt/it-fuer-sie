@@ -103,7 +103,7 @@ function Pricing() {
 				<p>
 					<strong>Vorab transparent:</strong> <br />
 					Umfang, Dauer und mögliche
-					Zusatzkosten werden vor Beginn besprochen.
+					Zusatzkosten werden vor Beginn kostenfrei & unverbindlich besprochen.
 				</p>
 				<p>
 					<strong>Keine versteckten Kosten:</strong> <br />
@@ -116,7 +116,7 @@ function Pricing() {
 				</p>
 				<p>
 					<strong>Zahlungsarten:</strong> <br />
-					Vor Ort Barzahlung, <br /> Kartenzahlung<br /> mit Beleg/Rechnung.
+					Vor Ort Barzahlung, <br /> Kartenzahlung,<br /> alles mit Beleg/Rechnung.
 				</p>
 			</div>
 		</section>

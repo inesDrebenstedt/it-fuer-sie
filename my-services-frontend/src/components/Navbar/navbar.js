@@ -30,6 +30,7 @@ function Navbar() {
 				<a href="#contact">Kontakt</a>
 				<a href="#imprint">Impressum</a>
 				<a href="#gts">AGB</a>
+				<a href="#casestudies">Aus meinem Alltag</a>
 			</div>
 		</nav>
 	);

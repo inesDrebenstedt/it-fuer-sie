@@ -1,0 +1,23 @@
+---
+slug: alditalk-einrichtung
+category: Smartphone
+title: Einrichtung eines neuen Datentarifs
+summary: Einrichtung, Datenübertragung und verständliche Einführung.
+duration: Ca. 1,5 Stunden
+service: Privater IT-Support
+---
+
+## Ausgangslage
+
+Das neue Smartphone musste eingerichtet werden.
+
+## Vorgehen
+
+- Datenübertragung
+- Einrichtung des Geräts
+- Erklärung wichtiger Funktionen
+- Sicherheitsmaßnahmen
+
+## Ergebnis
+
+Das Gerät ist einsatzbereit und kann sicher genutzt werden.

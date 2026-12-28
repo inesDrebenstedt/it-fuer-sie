@@ -94,6 +94,7 @@ const Contact = () => {
 								</p>
 								*/}
 								Wenn Sie auf "Termin buchen" klicken, stimmen Sie meinen <a href="#gts"> Allgemeinen Geschäftsbedingungen</a>{" "}
+								und <a href="#pricing"> Preisen</a>{" "}
 								 zu und werden für die Kalenderbuchung zu Cal.com weitergeleitet.
 								Die dort von Ihnen eingegebenen Angaben
 								werden von Cal.com verarbeitet und zur Bearbeitung Ihrer Anfrage an uns übermittelt.

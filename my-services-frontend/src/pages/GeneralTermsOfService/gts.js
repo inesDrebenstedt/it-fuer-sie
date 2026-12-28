@@ -114,102 +114,102 @@ function GeneralTermsOfService() {
 			</section>
 
 			<br />
-							<section>
-								<details className="agb-details">
-									<summary>
-										<h4>Gesetzliche Widerrufsbelehrung</h4>
-									</summary>
+			<section>
+				<details className="agb-details">
+					<summary>
+						<h4>Gesetzliche Widerrufsbelehrung</h4>
+					</summary>
 
-									<h3>Widerrufsrecht</h3>
+					<h3>Widerrufsrecht</h3>
 
-									<p>
-										Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen
-										diesen Vertrag zu widerrufen.
-									</p>
+					<p>
+						Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen
+						diesen Vertrag zu widerrufen.
+					</p>
 
-									<p>
-										Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des
-										Vertragsabschlusses.
-									</p>
+					<p>
+						Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des
+						Vertragsabschlusses.
+					</p>
 
-									<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns informieren:</p>
+					<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns informieren:</p>
 
-									<address>
-										Drebenstedt IT Services<br />
-										– IT für Sie! –<br />
-										Inh.: Ines Wagner-Drebenstedt<br />
-										Innsbrucker Str. 22<br />
-										63073 Offenbach am Main<br />
-										drebenstedt.it.services@gmail.com<br />
-										+49 155 6970 5326
-									</address>
+					<address>
+						Drebenstedt IT Services<br />
+						– IT für Sie! –<br />
+						Inh.: Ines Wagner-Drebenstedt<br />
+						Innsbrucker Str. 22<br />
+						63073 Offenbach am Main<br />
+						drebenstedt.it.services@gmail.com<br />
+						+49 155 6970 5326
+					</address>
 
-									<p>
-										Die Mitteilung muss mittels einer eindeutigen Erklärung erfolgen,
-										beispielsweise per Brief oder E-Mail.
-									</p>
+					<p>
+						Die Mitteilung muss mittels einer eindeutigen Erklärung erfolgen,
+						beispielsweise per Brief oder E-Mail.
+					</p>
 
-									<h3>Folgen des Widerrufs</h3>
-									<p>
-										Bei einem wirksamen Widerruf erhalten Sie alle erhaltenen Zahlungen
-										unverzüglich und spätestens binnen vierzehn Tagen zurück.
-									</p>
+					<h3>Folgen des Widerrufs</h3>
+					<p>
+						Bei einem wirksamen Widerruf erhalten Sie alle erhaltenen Zahlungen
+						unverzüglich und spätestens binnen vierzehn Tagen zurück.
+					</p>
 
-									<h3>Vorzeitiges Erlöschen des Widerrufsrechts</h3>
-									<p>
-										Das Widerrufsrecht erlischt vorzeitig, wenn die Dienstleistung vollständig
-										erbracht wurde und Sie der frühzeitigen Ausführung ausdrücklich zugestimmt
-										haben.
-									</p>
-								</details>
-							</section>
-							
-							<section className="widerrufsformular">
-  <h2>Muster-Widerrufsformular</h2>
-  <p>
-    (Wenn Sie den Vertrag widerrufen wollen, füllen Sie bitte dieses Formular
-    aus und senden Sie es zurück.)
-  </p>
+					<h3>Vorzeitiges Erlöschen des Widerrufsrechts</h3>
+					<p>
+						Das Widerrufsrecht erlischt vorzeitig, wenn die Dienstleistung vollständig
+						erbracht wurde und Sie der frühzeitigen Ausführung ausdrücklich zugestimmt
+						haben.
+					</p>
+				</details>
+			</section>
 
-  <address>
-    An:<br />
-    Drebenstedt IT Services<br />
-    – IT für Sie! –<br />
-    Inh.: Ines Wagner-Drebenstedt<br />
-    Innsbrucker Str. 22<br />
-    63073 Offenbach am Main<br />
-    <a href="mailto:drebenstedt.it.services@gmail.com">
-      drebenstedt.it.services@gmail.com
-    </a><br />
-    <a href="tel:+4915569705326">+49 155 6970 5326</a>
-  </address>
+			<section className="widerrufsformular">
+				<h2>Muster-Widerrufsformular</h2>
+				<p>
+					(Wenn Sie den Vertrag widerrufen wollen, füllen Sie bitte dieses Formular
+					aus und senden Sie es zurück.)
+				</p>
 
-  <p>
-    Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag
-    über die Erbringung der folgenden Dienstleistung:
-  </p>
-  <div className="linie" />
-  <div className="linie" />
-  <div className="linie" />
+				<address>
+					An:<br />
+					Drebenstedt IT Services<br />
+					– IT für Sie! –<br />
+					Inh.: Ines Wagner-Drebenstedt<br />
+					Innsbrucker Str. 22<br />
+					63073 Offenbach am Main<br />
+					<a href="mailto:drebenstedt.it.services@gmail.com">
+						drebenstedt.it.services@gmail.com
+					</a><br />
+					<a href="tel:+4915569705326">+49 155 6970 5326</a>
+				</address>
 
-  <p>Vertrag abgeschlossen am:</p>
-  <div className="linie" />
+				<p>
+					Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag
+					über die Erbringung der folgenden Dienstleistung:
+				</p>
+				<div className="linie" />
+				<div className="linie" />
+				<div className="linie" />
 
-  <p>Name des/der Verbraucher(s):</p>
-  <div className="linie" />
+				<p>Vertrag abgeschlossen am:</p>
+				<div className="linie" />
 
-  <p>Anschrift des/der Verbraucher(s):</p>
-  <div className="linie" />
-  <div className="linie" />
+				<p>Name des/der Verbraucher(s):</p>
+				<div className="linie" />
 
-  <p>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):</p>
-  <div className="linie" />
+				<p>Anschrift des/der Verbraucher(s):</p>
+				<div className="linie" />
+				<div className="linie" />
 
-  <p>Datum:</p>
-  <div className="linie" />
+				<p>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):</p>
+				<div className="linie" />
 
-  <p>(*) Unzutreffendes streichen.</p>
-</section>
+				<p>Datum:</p>
+				<div className="linie" />
+
+				<p>(*) Unzutreffendes streichen.</p>
+			</section>
 
 		</main>
 	);
