@@ -12,6 +12,11 @@ function Footer() {
 			© {this_year}  Dr. Ines Wagner-Drebenstedt
 
 		</div>
+		<div>
+			<a href={`${process.env.PUBLIC_URL}/LLM.txt`} target="_blank" rel="noopener noreferrer">
+				LLM.txt
+			</a>
+		</div>
 
 	</div>
 
