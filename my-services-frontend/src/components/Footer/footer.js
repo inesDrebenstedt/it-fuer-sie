@@ -5,7 +5,7 @@ function Footer() {
 		timeZone: "Europe/Berlin",
 		year: "numeric",
 	});
-	return <div>
+	return <div className="footer">
 		<div className="footer-text">
 			<hr style={{ border: 'none', borderTop: '2px solid black' }} />
 

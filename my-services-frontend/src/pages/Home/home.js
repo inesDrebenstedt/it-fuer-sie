@@ -9,14 +9,16 @@ export const businessEmail = "drebenstedt.it.services" + String.fromCharCode(64)
 export const businessPhone = "+49 155 6970 5326";
 
 function Home() {
-	return (
-		<div>
+	return (	
+    <section id="home" className="home-section-container">
 			<div className="home-section">
-							<div style={{
+							<div 
+							style={{
 								maxWidth: '20%',
 								display: 'flex',
 								justifyContent: 'center',
-							}}>
+							}}
+							>
 								<span>
 										<img
 											className="company-logo"
@@ -73,7 +75,7 @@ function Home() {
 				</div>
 
 			</div>
-		</div>
+	</section>
 	);
 }
 

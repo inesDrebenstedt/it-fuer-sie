@@ -32,6 +32,7 @@ function CaseStudies() {
 	];
 
 	return (
+		<div className="case-studies-container">	
 		<main className="case-studies-page">
 			<header className="case-studies-intro">
 				<p className="case-studies-kicker">Praxisbeispiele</p>
@@ -83,6 +84,7 @@ function CaseStudies() {
 				))}
 			</div>
 		</main>
+		</div>
 	);
 }
 

@@ -1,5 +1,22 @@
 .App {
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.route-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding-top: 72px;
+}
+
+.footer {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .route-scroll {
+    padding-top: 112px;
+  }
 }
 
 .App-logo {
@@ -50,12 +67,6 @@
     text-align: center;
     padding: 60px 20px;
     box-sizing: border-box;
-}
-
-.home-section {
-  margin-top: -7%;
-  text-align: center;
-  padding: 60px 20px;
 }
 
 @media (max-width: 768px) {

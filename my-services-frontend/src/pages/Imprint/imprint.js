@@ -3,10 +3,9 @@ import { businessEmail, myEmail, businessPhone } from '../Home/home';
 
 function Imprint() {
 	return (
-		<main className="imprint-page">
-			<h1>Impressum</h1>
-
-			<section aria-labelledby="provider-heading">
+		<div className="imprint-page">
+			<section aria-labelledby="provider-heading" className="provider-info">
+				<h1>Impressum</h1>
 				<h2 id="provider-heading">Angaben gemäß § 5 DDG</h2>
 
 				<p>
@@ -25,7 +24,7 @@ function Imprint() {
 				</p>
 			</section>
 
-			<section aria-labelledby="content-responsibility-heading">
+			<section aria-labelledby="content-responsibility-heading" className="content-responsibility">
 				<h2 id="content-responsibility-heading">
 					Verantwortlich für den Inhalt
 				</h2>
@@ -49,7 +48,7 @@ function Imprint() {
 				</div>
 
 				<p>
-					Der Schutz Ihrer personenbezogenen Daten ist uns wichtig.
+					Der Schutz Ihrer personenbezogenen Daten ist uns wichtig.<br />
 					Wir verarbeiten personenbezogene Daten ausschließlich im Rahmen
 					der Datenschutz-Grundverordnung (DSGVO) und der geltenden
 					deutschen Datenschutzgesetze.
@@ -68,7 +67,7 @@ function Imprint() {
 				<h3>Zwecke der Datenverarbeitung</h3>
 				<p>
 					Wir verarbeiten personenbezogene Daten insbesondere zur
-					Bereitstellung dieser Website, zur Beantwortung von Anfragen,
+					Bereitstellung dieser Website, zur Beantwortung von Anfragen,<br />
 					zur Terminabwicklung, zur Vertragserfüllung und zur Erfüllung
 					gesetzlicher Buchhaltungs- und Aufbewahrungspflichten.
 				</p>
@@ -86,7 +85,7 @@ function Imprint() {
 					<li>Termin- und Buchungsdaten</li>
 					<li>Rechnungs- und Vertragsdaten</li>
 					<li>
-						Technische Daten beim Websiteaufruf, insbesondere IP-Adresse,
+						Technische Daten beim Websiteaufruf, insbesondere IP-Adresse,<br />
 						Uhrzeit, Browserinformationen und aufgerufene Seiten
 					</li>
 				</ul>
@@ -131,7 +130,8 @@ function Imprint() {
 				<h3>Hosting und Serverdaten</h3>
 				<p>
 					Beim Aufruf dieser Website können technisch erforderliche Daten
-					in Serverprotokollen verarbeitet werden. Dazu zählen insbesondere
+					in Serverprotokollen verarbeitet werden.<br /> 
+					Dazu zählen insbesondere
 					die IP-Adresse, der Zeitpunkt des Zugriffs, die aufgerufene Seite,
 					der verwendete Browser sowie der HTTP-Statuscode.
 				</p>
@@ -145,14 +145,15 @@ function Imprint() {
 				<h3>E-Mail- und Kontaktanfragen</h3>
 				<p>
 					Wenn Sie uns per E-Mail oder über ein Kontaktformular kontaktieren,
-					werden Ihre Angaben einschließlich der übermittelten Kontaktdaten
+					werden Ihre Angaben einschließlich der übermittelten Kontaktdaten<br />
 					zur Bearbeitung der Anfrage und für mögliche Anschlussfragen
 					verarbeitet.
 				</p>
 
 				<p>
 					Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b
-					bzw. lit. f DSGVO. Die Daten werden gelöscht, sobald die Anfrage
+					bzw. lit. f DSGVO. Die Daten werden gelöscht, <br />
+					sobald die Anfrage
 					vollständig bearbeitet wurde und keine gesetzlichen
 					Aufbewahrungspflichten oder berechtigten Nachweispflichten bestehen.
 				</p>
@@ -168,7 +169,8 @@ function Imprint() {
 					<p>
 						Für die Online-Terminvereinbarung nutzen wir Cal.com.
 						Dabei werden insbesondere Name, E-Mail-Adresse,
-						gegebenenfalls Telefonnummer, gewünschter Termin,
+						gegebenenfalls Telefonnummer, <br />
+						gewünschter Termin,
 						Terminart und freiwillige Nachrichten verarbeitet.
 					</p>
 
@@ -181,7 +183,8 @@ function Imprint() {
 					<p>
 						Anbieter ist Cal.com, Inc. Je nach Vertrag, Infrastruktur und
 						Einstellungen können Daten in Drittstaaten verarbeitet werden,
-						insbesondere in den USA. Eine Übermittlung erfolgt nur, wenn
+						insbesondere in den USA. <br />
+						Eine Übermittlung erfolgt nur, wenn
 						die Voraussetzungen der DSGVO erfüllt sind, insbesondere
 						eine Angemessenheitsentscheidung nach Art. 45 DSGVO oder
 						geeignete Garantien nach Art. 46 DSGVO.
@@ -313,11 +316,17 @@ function Imprint() {
 				</p>
 
 				<h3>Cookies</h3>
+				{/*TODO: set Cookies
 				<p>
 					Diese Website verwendet einen technisch notwendigen
-					Zustimmungs-Cookie. Der Cookie speichert, ob die
+					Zustimmungs-Cookie. <br />
+					Der Cookie speichert, ob die
 					Cookie-Information bestätigt wurde. Die Speicherdauer beträgt
 					bis zu 365 Tage.
+				</p>
+				*/}
+				<p>
+					Diese Website verwendet keine Cookies. <br />
 				</p>
 
 				<p>
@@ -328,7 +337,8 @@ function Imprint() {
 				<h3>Zuständige Aufsichtsbehörde</h3>
 				<p>
 					Sie haben das Recht, sich bei einer zuständigen Datenschutz-
-					aufsichtsbehörde zu beschweren. Die für Ihren Wohnsitz oder
+					aufsichtsbehörde zu beschweren. <br />
+					Die für Ihren Wohnsitz oder
 					Ihre Tätigkeit zuständige Behörde kann über die Website der
 					Landesdatenschutzkonferenz ermittelt werden:
 					{' '}
@@ -345,7 +355,7 @@ function Imprint() {
 					Stand: 20. Dezember 2026
 				</p>
 			</section>
-		</main>
+		</div>
 	);
 }
 

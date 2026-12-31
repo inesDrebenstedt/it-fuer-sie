@@ -1,82 +1,90 @@
 .agb {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
-  text-align: left;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+	text-align: left;
 }
 
-.agb > header,
-.agb > section {
-  width: 100%;
-  max-width: 100%;
+.agb-container {
+	background-color: #f4f4f4;
+}
+
+.agb>header,
+.agb>section {
+	width: 100%;
+	max-width: 100%;
 }
 
 .agb header {
-  border-bottom: 1px solid currentColor;
-  padding-bottom: 1rem;
-  margin-bottom: 2rem;
+	border-bottom: 1px solid currentColor;
+	padding-bottom: 1rem;
+	margin-bottom: 2rem;
 }
 
 .agb header p {
-  margin: 0;
+	margin: 0;
 }
 
 .agb h1 {
-  font-size: 1.75rem;
-  line-height: 1.25;
-  margin: 0 0 0.5rem;
-  hyphens: auto;
+	font-size: 1.75rem;
+	line-height: 1.25;
+	margin: 0 0 0.5rem;
+	hyphens: auto;
 }
 
 .agb h2 {
-  font-size: 1.15rem;
-  margin: 2rem 0 0.5rem;
+	font-size: 1.15rem;
+	margin: 2rem 0 0.5rem;
 }
 
 .agb ul {
-  padding-left: 1.25rem;
-  list-style: disc;
+	padding-left: 1.25rem;
+	list-style: disc;
 }
 
 
 .agb-details {
-  width: 100%;
-  border: 1px solid #dce5eb;
-  border-radius: 10px;
-  padding: 0 1.25rem;          /* none at top or bottom */
+	width: 100%;
+	border: 1px solid #dce5eb;
+	border-radius: 10px;
+	padding: 0 1.25rem;
+	/* none at top or bottom */
 }
 
 .agb-details[open] {
-  padding-bottom: 1.25rem;     /* space below the text when opened */
+	padding-bottom: 1.25rem;
+	/* space below the text when opened */
 }
 
 .agb-details summary {
-  cursor: pointer;
-  list-style-position: inside;
-  text-align: center;   /* left to right */
-  padding: 8px 12px;  /* same space above and below */
+	cursor: pointer;
+	list-style-position: inside;
+	text-align: center;
+	/* left to right */
+	padding: 8px 12px;
+	/* same space above and below */
 }
 
 .agb-details summary h4 {
-  display: inline;
-    margin: 0;
-  	line-height: 1.5;
+	display: inline;
+	margin: 0;
+	line-height: 1.5;
 }
 
 .widerrufsformular {
-  margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid currentColor;
-  text-align: left;
+	margin-top: 3rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid currentColor;
+	text-align: left;
 }
 
 .widerrufsformular address {
-  font-style: normal;
+	font-style: normal;
 }
 
 .widerrufsformular .linie {
-  height: 2rem;
-  border-bottom: 1px solid currentColor;
+	height: 2rem;
+	border-bottom: 1px solid currentColor;
 }

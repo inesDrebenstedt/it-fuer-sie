@@ -4,7 +4,11 @@
     border: none; // optional, um die Box sichtbar zu machen
     box-sizing: border-box;
 	text-align: center;
-	 margin: 0 auto; 
+	margin: 0 auto; 
+}
+
+.about-page-container {
+	background-color: #f4f4f4;
 }
 
 @media (max-width: 768px) {
@@ -20,8 +24,7 @@
 
 .about-profile-image {
   display: block;
-  width: 70%;
-  max-width: 220px;
+  max-width: 40%;
   height: auto;
   margin: 0 auto;
 }
@@ -31,6 +34,13 @@
     max-width: 100%;
     margin: 32px auto;
     text-align: justify;
+}
+
+.about-block-call-to-action {
+	display: block;
+	max-width: 100%;
+	margin: 32px auto;
+	text-align: center;
 }
 
 .icon-section {
@@ -47,7 +57,7 @@
 }
 
 .about-title {
-	margin-left: -1%;
+	margin-left: 0%;
 }
 
 

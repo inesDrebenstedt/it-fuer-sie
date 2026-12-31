@@ -22,8 +22,8 @@ function Pricing() {
 			period: (
 				<>
 					<span style={{ fontSize: '0.8em' }}>
-	+20 € je weitere <br /> angefangene Viertelstunde
-</span>
+						+20 € je weitere <br /> angefangene Viertelstunde
+					</span>
 					<br />
 					zzgl. 30 € Anfahrtskosten
 				</>

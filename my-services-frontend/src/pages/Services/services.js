@@ -37,6 +37,7 @@ function Services() {
     ];
 
     return (
+	<div className="services-page-container">
         <section className="services-page">
             <header className="services-intro">
                 <h1>IT-Dienstleistungen für Computer, Smartphone & Co.</h1>
@@ -61,6 +62,7 @@ function Services() {
                 ))}
             </div>
         </section>
+	</div>
     );
 }
 
