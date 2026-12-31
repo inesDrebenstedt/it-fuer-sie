@@ -1,6 +1,4 @@
 import './contact.scss';
-import { useRef, useState, useCallback } from "react";
-import Button from '../../components/Button/button';
 //Webpack / Vite takes all imported CSS files and injects them into the single global CSS bundle at runtime:
 import { getCalApi } from "@calcom/embed-react";
 import { useEffect } from "react";
@@ -15,37 +13,6 @@ const Contact = () => {
 			cal("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
 		})();
 	}, [])
-
-	const [isMailSent, setIsMailSent] = useState(false);
-	const refForm = useRef();
-
-	const submitContactForm = async (data) => {
-		const response = await fetch('http://localhost:3001/api/contact', {
-			method: 'POST',
-			headers: {
-				'Content-Type': 'application/json'
-			},
-			body: JSON.stringify(data),
-		});
-
-		return response.json();
-	}
-
-
-	const sendEmail = (e) => {
-		e.preventDefault();
-		const formData = new FormData(e.target);
-		const payload = {
-			name: formData.get('from_name'),
-			subject: formData.get('subjectField'),
-			email: formData.get('sender_email'),
-			message: formData.get('message'),
-		};
-		const result = submitContactForm(payload);
-
-		setIsMailSent(true);
-		e.target.reset();
-	}
 
 	return (
 		<>

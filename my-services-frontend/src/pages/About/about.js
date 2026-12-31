@@ -1,12 +1,12 @@
 import MyFace from '../../assets/pictures/MyFace.png'
 import './about.scss'
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
-import Button from '../../components/Button/button';
+import { Link } from 'react-router-dom';
 
 function About() {
 	return (
 		<section id="about" className="about-me-section">
-			<h2 className="about-title">Über mich</h2>
+			<h1 className="about-title">Über mich</h1>
 
 			<div style={{
 				fontWeight: 'bold',
@@ -75,11 +75,9 @@ function About() {
 				<br />
 
 				<div className="go-to-contact">
-					<a href="#contact" style={{ color: '#fff', margin: '0 15px', textDecoration: 'none' }}>
-						<Button type="submit" className="go-to-contact-button">
-							Nehmen Sie unverbindlich Kontakt auf
-						</Button>
-					</a>
+					<Link to="/kontakt" className="go-to-contact-button" style={{ margin: '0 15px' }}>
+						Nehmen Sie unverbindlich Kontakt auf
+					</Link>
 				</div>
 				<br />
 				<br />

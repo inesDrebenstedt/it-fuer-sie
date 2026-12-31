@@ -5,13 +5,13 @@
 ## Website
 
 - [IT für Sie - Startseite](https://inesdrebenstedt.github.io/it-fuer-sie/)
-- [Dienstleistungen](https://inesdrebenstedt.github.io/it-fuer-sie/#services)
-- [Über mich](https://inesdrebenstedt.github.io/it-fuer-sie/#about)
-- [Preise](https://inesdrebenstedt.github.io/it-fuer-sie/#pricing)
-- [Kontakt](https://inesdrebenstedt.github.io/it-fuer-sie/#contact)
-- [Praxisbeispiele](https://inesdrebenstedt.github.io/it-fuer-sie/#casestudies)
-- [Impressum und Datenschutzerklärung](https://inesdrebenstedt.github.io/it-fuer-sie/#imprint)
-- [Allgemeine Geschäftsbedingungen](https://inesdrebenstedt.github.io/it-fuer-sie/#gts)
+- [Dienstleistungen](https://inesdrebenstedt.github.io/it-fuer-sie/dienstleistungen)
+- [Über mich](https://inesdrebenstedt.github.io/it-fuer-sie/ueber-mich)
+- [Preise](https://inesdrebenstedt.github.io/it-fuer-sie/preise)
+- [Kontakt](https://inesdrebenstedt.github.io/it-fuer-sie/kontakt)
+- [Praxisbeispiele](https://inesdrebenstedt.github.io/it-fuer-sie/aus-meinem-alltag)
+- [Impressum und Datenschutzerklärung](https://inesdrebenstedt.github.io/it-fuer-sie/impressum)
+- [Allgemeine Geschäftsbedingungen](https://inesdrebenstedt.github.io/it-fuer-sie/agb)
 
 ## Leistungen
 

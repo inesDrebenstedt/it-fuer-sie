@@ -38,13 +38,14 @@ function Services() {
 
     return (
         <section className="services-page">
-            <div className="services-intro">
+            <header className="services-intro">
+                <h1>IT-Dienstleistungen für Computer, Smartphone & Co.</h1>
                 <p>
                     Technik muss nicht kompliziert sein. <br/>
                     Ich unterstütze Sie persönlich, verständlich -
                     ohne unnötige Fachbegriffe.
                 </p>
-            </div>
+            </header>
 
             <div className="services-grid">
                 {services.map((service, index) => (

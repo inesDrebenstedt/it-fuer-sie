@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+	<meta charset="utf-8" />
+	<title>Weiterleitung</title>
+	<script>
+		(function () {
+			var location = window.location;
+			var pathSegmentsToKeep = location.hostname.endsWith('github.io') ? 1 : 0;
+			var pathSegments = location.pathname.split('/');
+			var basePath = pathSegments.slice(0, pathSegmentsToKeep + 1).join('/');
+			var route = pathSegments.slice(pathSegmentsToKeep + 1).join('/').replace(/&/g, '~and~');
+			var query = location.search ? '&' + location.search.slice(1).replace(/&/g, '~and~') : '';
+			var redirectUrl = location.protocol + '//' + location.host + basePath + '/?/' + route + query + location.hash;
+			window.location.replace(redirectUrl);
+		})();
+	</script>
+</head>
+<body></body>
+</html>

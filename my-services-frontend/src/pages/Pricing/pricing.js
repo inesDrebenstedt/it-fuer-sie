@@ -1,4 +1,5 @@
 import './pricing.scss';
+import { Link } from 'react-router-dom';
 
 function Pricing() {
 	const plans = [
@@ -92,9 +93,9 @@ function Pricing() {
 							))}
 						</ul>
 
-						<a className="pricing-button" href="#contact">
+						<Link className="pricing-button" to="/kontakt">
 							Angebot anfragen
-						</a>
+						</Link>
 					</article>
 				))}
 			</div>

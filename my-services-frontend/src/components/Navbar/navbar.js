@@ -1,36 +1,19 @@
 
-import './navbar.scss'
+import './navbar.scss';
+import { Link } from 'react-router-dom';
 
 function Navbar() {
 	return (
-		<nav className="navbar">
-			<div style={{ fontWeight: 'bold', fontSize: '1.2em' }}>
-				<span>
-					<a href="https://inesdrebenstedt.github.io/aboutmepage" target="_blank" rel="noopener noreferrer">
-						{/*
-					<img className='logo-image' style={{
-						display: 'block',
-						marginTop: '0.5%',
-						marginLeft: '-1%',
-						marginBottom: '1%',
-						width: '35%',
-						height: 'auto',
-						objectFit: 'contain',
-						position: 'relative'
-					}} src={logo} alt="logo" />
-					*/}
-					</a>
-				</span>
-			</div>
+		<nav className="navbar" aria-label="Hauptnavigation">
 			<div className="nav-links">
-				<a href="#home">Startseite</a>
-				<a href="#services">Dienstleistungen</a>
-				<a href="#about">Über mich</a>
-				<a href="#pricing">Preise</a>
-				<a href="#contact">Kontakt</a>
-				<a href="#imprint">Impressum</a>
-				<a href="#gts">AGB</a>
-				<a href="#casestudies">Aus meinem Alltag</a>
+				<Link to="/">Startseite</Link>
+				<Link to="/dienstleistungen">Dienstleistungen</Link>
+				<Link to="/ueber-mich">Über mich</Link>
+				<Link to="/preise">Preise</Link>
+				<Link to="/kontakt">Kontakt</Link>
+				<Link to="/impressum">Impressum</Link>
+				<Link to="/agb">AGB</Link>
+				<Link to="/aus-meinem-alltag">Aus meinem Alltag</Link>
 			</div>
 		</nav>
 	);

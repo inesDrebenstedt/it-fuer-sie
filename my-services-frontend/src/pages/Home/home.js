@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaPhone, FaEnvelope } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 import './home.scss';
-import Button from '../../components/Button/button';
 import LogoGreyhouse from '../../assets/pictures/LogoGreyhouse.png';
 
 export const myEmail = "itfuersie" + String.fromCharCode(64) + "web.de";
@@ -28,7 +28,7 @@ function Home() {
 										/>
 								</span>
 							</div>
-				<h2>IT-Hilfe für Computer, Smartphone & Co.</h2>
+				<h1>IT-Hilfe für Computer, Smartphone & Co.</h1>
 
 				<p className="phone-paragraph">
 					<FaPhone className="fa-icon phone-icon" />
@@ -49,21 +49,9 @@ function Home() {
 				<br />
 
 				<div className="link-to-services">
-					<a href="#services" className="home-link">
-						{/*
-						 <Button
-							type="submit"
-							className="services-button"
-						>
-							Einrichtung, Benutzerführung,
-							<br /> Handy, Computer, Drucker & Co. <br />
-							Künstliche Intelligenz im Alltag, Datenschutz
-						</Button>
-						  */}
-						<Button type="button" className="services-button">
-							Dienstleistungen ansehen
-						</Button>
-					</a>
+					<Link to="/dienstleistungen" className="services-button home-link">
+						Dienstleistungen ansehen
+					</Link>
 				</div>
 
 				<br />
@@ -79,12 +67,9 @@ function Home() {
 				</p>
 
 				<div>
-					<a href="#contact" className="home-link">
-						< Button type="submit" className="go-to-contact-button">
-							Hier Kontakt aufnehmen
-						</Button>
-
-					</a>
+					<Link to="/kontakt" className="go-to-contact-button home-link">
+						Hier Kontakt aufnehmen
+					</Link>
 				</div>
 
 			</div>

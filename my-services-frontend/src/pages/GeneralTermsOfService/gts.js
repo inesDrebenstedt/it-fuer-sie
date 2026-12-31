@@ -1,5 +1,4 @@
 import './gts.scss';
-import { businessEmail, myEmail, businessPhone } from '../Home/home';
 
 function GeneralTermsOfService() {
 	return (

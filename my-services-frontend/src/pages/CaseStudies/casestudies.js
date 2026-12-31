@@ -1,15 +1,4 @@
 import './casestudies.scss';
-import { Link } from 'react-router-dom';
-
-{/* TODO
-<Link
-  to={`/case-studies/${study.slug}`}
-  className="case-study-button"
->
-  Fallstudie ansehen
-</Link>
-*/}
-
 
 function CaseStudies() {
 	const caseStudies = [
