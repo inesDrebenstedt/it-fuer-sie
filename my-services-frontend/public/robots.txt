@@ -1,3 +1,4 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+Sitemap: https://inesdrebenstedt.github.io/it-fuer-sie/sitemap.xml
